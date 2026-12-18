@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jotun Muralux Sidi Bel Abbès | Revendeur agréé Jotun</title>
+<meta name="description" content="Jotun Muralux, revendeur agréé Jotun à Sidi Bel Abbès. Deux magasins : peintures intérieures et extérieures, outils de peinture, mise à la teinte et conseil couleur. 0560 08 93 95 · 0560 31 18 48.">
+<link rel="icon" href="assets/jotun-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#031E45; --navy-2:#1C3560;
+  --yellow:#F0AB00; --yellow-press:#D69800;
+  --red:#D52B1E;
+  --mist:#F4F3F0; --line:#E2DFD8; --muted:#55606F;
+  --sand:#F6F0E6; --sand-2:#EDE3D1;
+  --fs-display:clamp(2.5rem,5.6vw,4.75rem);
+  --fs-h2:clamp(1.875rem,3.2vw,2.75rem);
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:40px;--s6:48px;--s8:64px;--s12:96px;
+  --gutter:clamp(20px,5vw,72px);
+  --section:clamp(64px,9vw,112px);
+  --header:72px;
+  --radius:14px; --pill:999px;
+  --shadow:0 8px 24px rgba(3,30,69,.08);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header)}
+body{font-family:"Noto Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--navy);background:var(--sand);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{line-height:1.1;font-weight:800;letter-spacing:-0.02em}
+img,svg,iframe{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--gutter)}
+section{padding-block:var(--section)}
+.kicker{display:inline-flex;align-items:center;gap:var(--s1);font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--navy-2);margin-bottom:var(--s2)}
+.kicker::before{content:"";width:12px;height:12px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--yellow);box-shadow:0 0 0 3px rgba(240,171,0,.2)}
+.mark{background:linear-gradient(transparent 58%,rgba(240,171,0,.5) 58%,rgba(240,171,0,.5) 92%,transparent 92%);padding-inline:2px}
+.h2{font-size:var(--fs-h2);max-width:20ch}
+.lead{color:var(--muted);max-width:54ch;margin-top:var(--s2)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:var(--s2);top:var(--s2);z-index:100;background:var(--navy);color:#fff;padding:var(--s1) var(--s2)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);min-height:48px;padding:var(--s1) var(--s3);border-radius:var(--pill);font:700 1rem/1 "Noto Sans",sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent;white-space:nowrap;transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease),box-shadow .2s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--yellow);color:var(--navy)}
+.btn-primary:hover{background:var(--yellow-press);box-shadow:var(--shadow)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-outline{border-color:var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#1EBE5A}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+/* En-tête collant */
+.header{position:sticky;top:0;z-index:40;height:var(--header);background:rgba(246,240,230,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:var(--s3);max-width:1440px}
+.brand{display:flex;align-items:center;gap:var(--s2);text-decoration:none;flex:none}
+.brand img{height:36px;width:auto}
+.brand .sep{width:1px;height:28px;background:var(--line)}
+.brand .name{display:flex;flex-direction:column;line-height:1.2}
+.brand .name b{font-weight:800;font-size:.9375rem;letter-spacing:.02em}
+.brand .name span{font-size:.8125rem;color:var(--muted)}
+.menu{display:flex;gap:4px;list-style:none}
+.menu .top{position:relative;display:flex;align-items:center;height:var(--header);padding:0 14px;font-weight:600;font-size:.9375rem;color:var(--muted);text-decoration:none;transition:color .2s var(--ease)}
+.menu .top::after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:3px;background:var(--yellow);transform:scaleX(0);transition:transform .3s var(--ease)}
+.menu .top:hover,.menu .top.on,.mm:hover .top,.mm.open .top{color:var(--navy)}
+.menu .top.on::after{transform:scaleX(1)}
+.menu .top:focus-visible{outline-offset:-3px}
+.head-actions{display:flex;align-items:center;gap:var(--s2)}
+/* Menus déroulants */
+.menu .top{gap:6px}
+.menu .sm{display:none}
+.menu .top svg{width:14px;height:14px;transition:transform .25s var(--ease)}
+.mm.open .top svg{transform:rotate(180deg)}
+.drop{position:fixed;left:0;right:0;top:var(--header);z-index:39;background:#fff;border-top:1px solid var(--line);box-shadow:0 28px 48px rgba(3,30,69,.16);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .25s var(--ease),visibility 0s linear .25s;max-height:calc(100vh - var(--header));overflow-y:auto}
+.mm.open .drop{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+@media (hover:hover) and (min-width:981px){
+  .mm:hover .drop,.mm:focus-within .drop{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .mm:hover .top svg,.mm:focus-within .top svg{transform:rotate(180deg)}
+}
+.mm.shut .drop{opacity:0!important;visibility:hidden!important}
+.drop-in{max-width:1440px;margin:0 auto;padding:var(--s4) var(--gutter) var(--s5);display:grid;grid-template-columns:1fr 340px;gap:var(--s5)}
+.drop-k{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin-bottom:var(--s2)}
+.drop-links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px var(--s2)}
+.drop-links a{display:flex;align-items:center;gap:14px;padding:12px;border-radius:12px;color:var(--navy);text-decoration:none;transition:background-color .2s var(--ease),transform .15s var(--ease)}
+.drop-links a:hover{background:var(--sand)}
+.drop-links a:active{transform:scale(.98)}
+.drop-links a:focus-visible{outline:3px solid var(--yellow);outline-offset:0}
+.drop-links b{display:block;font-size:1rem;line-height:1.3}
+.drop-links small{display:block;font-size:.8125rem;color:var(--muted);line-height:1.4}
+.drop-links span{flex:1;min-width:0}
+.drop-links .arr{flex:none;width:18px;height:18px;opacity:0;transform:translateX(-6px);transition:opacity .2s var(--ease),transform .2s var(--ease)}
+.drop-links a:hover .arr,.drop-links a:focus-visible .arr{opacity:1;transform:none;color:var(--red)}
+.drop-links img{flex:none;width:64px;height:80px;object-fit:cover;border-radius:8px;transition:transform .3s var(--ease)}
+.drop-links a:hover img{transform:scale(1.06)}
+.drop-links.rooms{grid-template-columns:repeat(3,minmax(0,1fr))}
+.drop-in > div:only-child{grid-column:1/-1}
+.drop-stores{display:grid;gap:12px;align-content:start}
+.drop-stores .drop-k{margin-bottom:0}
+.ds{background:var(--sand);border-radius:12px;padding:14px 16px}
+.ds b{display:block;font-size:.9375rem}
+.ds span{display:block;font-size:.8125rem;color:var(--muted)}
+.ds-act{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px}
+.ds-act a{font-weight:700;font-size:.875rem;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--yellow);transition:color .2s var(--ease)}
+.ds-act a:hover{color:var(--red)}
+.drop-fig{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;align-self:start}
+.drop-fig img{width:100%;height:100%;object-fit:cover}
+.drop-fig figcaption{position:absolute;left:12px;bottom:12px;padding:4px 12px;border-radius:var(--pill);background:rgba(255,255,255,.92);font-size:.75rem;font-weight:700}
+
+/* Réseaux sociaux (couleurs officielles) */
+.socials{display:flex;gap:var(--s1);align-items:center}
+.soc{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;color:#fff;transition:filter .2s var(--ease),transform .15s var(--ease),box-shadow .2s var(--ease)}
+.soc svg{width:18px;height:18px}
+.soc:hover{filter:brightness(1.1);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.soc:active{transform:scale(.94)}
+.soc-ig{background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)}
+.soc-tt{background:#000}
+.soc-fb{background:#1877F2}
+.soc-fb svg{width:22px;height:22px}
+
+/* Rail fixe : réseaux + appel, suit le visiteur */
+.rail{position:fixed;left:var(--s2);top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:var(--s1);padding:var(--s1);background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s var(--ease)}
+.rail.show{opacity:1;pointer-events:auto}
+.rail .socials{flex-direction:column}
+.rail .tel{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius);background:var(--yellow);color:var(--navy)}
+.rail .tel svg{width:18px;height:18px}
+
+/* WhatsApp flottant */
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:45;display:inline-flex;align-items:center;gap:var(--s1);height:56px;padding:0 var(--s3) 0 var(--s2);border-radius:999px;background:#25D366;color:#fff;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,.4);transition:transform .2s var(--ease),background-color .2s var(--ease)}
+.wa-float svg{width:28px;height:28px}
+.wa-float:hover{background:#1EBE5A;transform:translateY(-2px)}
+.wa-float:active{transform:scale(.97)}
+
+/* Apparition au défilement */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+
+/* 1 · Accueil plein écran */
+.hero{position:relative;isolation:isolate;min-height:calc(100svh - var(--header));display:flex;flex-direction:column;justify-content:flex-end;color:#fff;padding:0;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%;animation:zoom 14s var(--ease) both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,30,69,.9) 0%,rgba(3,30,69,.6) 45%,rgba(3,30,69,.05) 75%),linear-gradient(0deg,rgba(3,30,69,.85) 0%,rgba(3,30,69,0) 40%)}
+.hero .wrap{width:100%;padding-top:var(--s12)}
+.badge{display:inline-flex;align-items:center;gap:var(--s1);padding:6px var(--s2);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:var(--radius);font-size:.8125rem;font-weight:600;margin-bottom:var(--s3)}
+.badge svg{width:16px;height:16px;color:var(--yellow)}
+.hero h1{font-size:var(--fs-display);max-width:13ch}
+.hero h1 span{color:var(--yellow)}
+.hero .lead{color:rgba(255,255,255,.88);font-size:1.1875rem;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:var(--s1);margin-top:var(--s4)}
+.strip{display:grid;grid-template-columns:1fr 1fr;max-width:720px;margin-top:var(--s8);border-top:1px solid rgba(255,255,255,.3)}
+.strip > *{padding:var(--s3) var(--s3) var(--s4) 0;text-decoration:none}
+.strip > * + *{padding-left:var(--s3);border-left:1px solid rgba(255,255,255,.18)}
+.strip small{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.65);font-weight:700}
+.strip b{display:block;font-size:1.0625rem;font-weight:700;margin-top:4px}
+.strip a:hover b{color:var(--yellow)}
+.scroll-hint{position:absolute;right:var(--gutter);bottom:clamp(56px,8vw,104px);z-index:2;display:flex;align-items:center;gap:var(--s1);font-size:.8125rem;font-weight:600;color:rgba(255,255,255,.8);text-decoration:none}
+.scroll-hint i{width:24px;height:38px;border:2px solid currentColor;border-radius:999px;position:relative}
+.scroll-hint i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:currentColor;animation:wheel 1.6s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+/* Coulure de peinture sous l'accueil */
+.drip{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(40px,6vw,84px);z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,6vw,84px)}
+.swatch-card{position:absolute;right:var(--gutter);top:clamp(32px,8vh,96px);z-index:2;display:flex;gap:var(--s2);align-items:center;padding:var(--s2);padding-right:var(--s3);background:#fff;color:var(--navy);border-radius:var(--radius);box-shadow:0 18px 40px rgba(3,30,69,.3);transform:rotate(3deg)}
+.swatch-card i{width:64px;height:84px;border-radius:10px;background:#CFAF9C;box-shadow:inset 0 -18px 0 rgba(0,0,0,.06)}
+.swatch-card small{display:block;font-size:.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.swatch-card b{display:block;font-size:1.125rem;line-height:1.2}
+.swatch-card span{font-size:.8125rem;color:var(--muted)}
+
+/* Nos couleurs */
+.colors .top{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s2);margin-top:var(--s5)}
+.ccard{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.ccard:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(3,30,69,.16)}
+.ccard .ph{position:relative;aspect-ratio:3/4;overflow:hidden}
+.ccard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.ccard:hover .ph img{transform:scale(1.06)}
+.ccard .ph span{position:absolute;left:10px;top:10px;padding:3px 10px;border-radius:var(--pill);background:rgba(255,255,255,.92);font-size:.6875rem;font-weight:700}
+.ccard > i{display:block;height:56px;background:var(--c)}
+.ccard .meta{padding:12px var(--s2) var(--s2)}
+.ccard small{display:block;font-size:.75rem;font-weight:700;color:var(--muted)}
+.ccard b{display:block;font-size:1rem;line-height:1.25;margin-top:2px}
+.ccard em{display:block;font-style:normal;font-size:.8125rem;color:var(--muted);margin-top:2px}.note{margin-top:var(--s3);font-size:.9375rem;color:var(--muted)}
+.note b{color:var(--navy)}
+
+/* Rayon gamme intérieure */
+.shelf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s3);margin-top:var(--s8)}
+#gamme,#calc,#quote{scroll-margin-top:calc(var(--header) + 24px)}
+.shelf-head h3{font-size:clamp(1.375rem,2.4vw,1.875rem)}
+.shelf-head p{color:var(--muted);font-size:.9375rem;margin-top:4px}
+.shelf-nav{display:flex;gap:var(--s1)}
+.shelf-nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:transparent;color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+.shelf-nav button:hover{background:var(--navy);color:#fff}
+.shelf-nav button:active{transform:scale(.94)}
+.shelf-nav svg{width:20px;height:20px}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3 * var(--s2)) / 4);gap:var(--s2);margin-top:var(--s3);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:var(--s1)}
+.shelf::-webkit-scrollbar{display:none}
+.pcard{scroll-snap-align:start;background:#fff;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(3,30,69,.14)}
+.pcard .pic{background:var(--tint,#E1D6C1);padding:var(--s3) var(--s3) 0}
+.pcard img{width:100%;aspect-ratio:480/493;object-fit:contain;mix-blend-mode:multiply;transition:transform .5s var(--ease)}
+.pcard:hover img{transform:scale(1.05) rotate(-2deg)}
+.pcard .txt{padding:var(--s2) var(--s3) var(--s3)}
+.pcard small{font-size:.6875rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+.pcard h4{font-size:1.0625rem;line-height:1.25;margin:4px 0 6px}
+.pcard p{font-size:.875rem;color:var(--muted)}
+/* Onglets couleurs */
+.tabs{display:flex;width:fit-content;max-width:100%;gap:4px;padding:4px;margin-top:var(--s4);background:#fff;border-radius:var(--pill);box-shadow:var(--shadow);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;background:transparent;color:var(--navy);font:inherit;font-size:.9375rem;font-weight:700;padding:10px 22px;border-radius:var(--pill);cursor:pointer;white-space:nowrap;transition:background-color .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+.tabs button:hover{background:var(--sand-2)}
+.tabs button:active,.subtabs button:active{transform:scale(.96)}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+.tabs button:focus-visible,.subtabs button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.panel{margin-top:var(--s4)}
+.panel[hidden],.shelf[hidden],.ccard[hidden]{display:none!important}
+.panel.show,.shelf.show{animation:panelIn .45s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.subtabs{display:flex;gap:var(--s1);flex-wrap:wrap}
+.shelf-head .subtabs{margin-top:var(--s2)}
+.subtabs button{border:2px solid var(--navy);background:transparent;color:var(--navy);font:inherit;font-size:.875rem;font-weight:700;padding:6px 18px;border-radius:var(--pill);cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease)}
+.subtabs button:hover{background:rgba(3,30,69,.07)}
+.subtabs button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow)}
+.cards.rooms{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--s3)}
+.ccard[data-room="facade"] > i{display:none}
+.panel-lead{color:var(--muted);max-width:62ch}
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}
+.theme{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow)}
+.theme img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.theme:hover img{transform:scale(1.05)}
+.theme div{position:absolute;inset:auto 0 0 0;padding:var(--s5) var(--s3) var(--s3);background:linear-gradient(0deg,rgba(3,30,69,.88),rgba(3,30,69,0));color:#fff}
+.theme small{font-size:.6875rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--yellow)}
+.theme b{display:block;font-size:1.25rem;line-height:1.2;margin-top:2px}
+.theme em{display:block;font-style:normal;font-size:.875rem;opacity:.85;margin-top:2px}
+.chips{list-style:none;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--s2);margin-top:var(--s3)}
+#p-2026 .chips{grid-template-columns:repeat(12,minmax(0,1fr))}
+#p-ext .chips{grid-template-columns:repeat(9,minmax(0,1fr))}
+.chip{background:#fff;border-radius:10px;padding:6px 6px 12px;box-shadow:var(--shadow);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.chip:hover{transform:translateY(-4px) rotate(-1.5deg);box-shadow:0 14px 28px rgba(3,30,69,.16)}
+.chip i{display:block;aspect-ratio:3/4;border-radius:6px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(3,30,69,.08)}
+.chip small{display:block;margin-top:8px;padding-inline:4px;font-size:.6875rem;font-weight:700;color:var(--muted)}
+.chip b{display:block;padding-inline:4px;font-size:.8125rem;line-height:1.25}
+.colls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);margin-top:var(--s3)}
+.coll{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.coll:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(3,30,69,.14)}
+.coll img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.coll div{padding:12px var(--s2) var(--s2)}
+.coll small{display:block;font-size:.75rem;font-weight:700;color:var(--muted)}
+.coll b{display:block;font-size:1.125rem;line-height:1.25}
+.coll em{display:block;font-style:normal;font-size:.8125rem;color:var(--muted)}
+
+/* 2 · Jotun */
+.jotun .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:var(--s8);align-items:center}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:var(--s5);border-top:1px solid var(--navy)}
+.figs div{padding:var(--s2) var(--s1) 0 0}
+.figs b{display:block;font-size:clamp(1.75rem,3vw,2.5rem);font-weight:800;line-height:1.1}
+.figs span{font-size:.8125rem;color:var(--muted)}
+.points{list-style:none;display:grid;gap:var(--s2);margin-top:var(--s4)}
+.points li{display:grid;grid-template-columns:24px 1fr;gap:var(--s2);font-size:.9375rem;color:var(--muted)}
+.points b{color:var(--navy)}
+.points svg{width:22px;height:22px;color:var(--red)}
+.src{font-size:.75rem;color:var(--muted);margin-top:var(--s2)}
+.ph{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;background:var(--mist)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ph:hover img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:var(--s2);bottom:var(--s2);background:rgba(255,255,255,.95);padding:6px var(--s2);border-radius:var(--radius);font-size:.8125rem;font-weight:600}
+.jotun .ph{aspect-ratio:4/4.4}
+
+/* 3 · Produits */
+.prod{background:#fff;border-radius:40px 40px 0 0}
+#services{background:#fff;border-radius:0 0 40px 40px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap}
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:var(--s2);margin-top:var(--s5)}
+.card{position:relative;isolation:isolate;min-height:480px;border-radius:var(--radius);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:var(--s4);background:var(--navy)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s var(--ease)}
+.card:hover img{transform:scale(1.05)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(3,30,69,.92) 0%,rgba(3,30,69,.45) 50%,rgba(3,30,69,0) 80%)}
+.card .tag{font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--yellow)}
+.card h3{font-size:clamp(1.375rem,2.2vw,1.875rem);margin:6px 0 var(--s1)}
+.card p{font-size:.9375rem;opacity:.9;max-width:36ch}
+.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--s2)}
+.card li{font-size:.75rem;font-weight:700;padding:4px 10px;border:1px solid rgba(255,255,255,.6);border-radius:var(--radius)}
+
+/* 4 · Services */
+.serv-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:var(--s8);align-items:center}
+.serv{list-style:none;margin-top:var(--s4);border-top:1px solid var(--navy)}
+.serv li{display:grid;grid-template-columns:40px 1fr;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.serv .ic{width:40px;height:40px;border-radius:var(--radius);background:var(--navy);color:var(--yellow);display:grid;place-items:center}
+.serv .ic svg{width:20px;height:20px}
+.serv h3{font-size:1.125rem}
+.serv p{font-size:.9375rem;color:var(--muted)}
+.collage{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:var(--s2);height:600px}
+.collage .ph:first-child{grid-row:1/3}
+
+/* 5 · Inspirations : bande qui défile comme un film */
+.insp{background:var(--navy);color:#fff;overflow:hidden}
+.insp .kicker{color:rgba(255,255,255,.8)}
+.insp .lead{color:rgba(255,255,255,.75)}
+.film{margin-top:var(--s6);display:flex;gap:var(--s2);width:max-content;animation:film 60s linear infinite}
+.film:hover{animation-play-state:paused}
+.film figure{position:relative;margin:0;width:clamp(240px,28vw,380px);aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;flex:none;background:var(--navy-2)}
+.film figure:nth-child(even){aspect-ratio:4/3.6;align-self:flex-end}
+.film img{width:100%;height:100%;object-fit:cover}
+.film figcaption{position:absolute;left:var(--s1);bottom:var(--s1);background:rgba(3,30,69,.85);padding:4px 10px;border-radius:var(--radius);font-size:.75rem;font-weight:600}
+@keyframes film{to{transform:translateX(-50%)}}
+
+/* 6 · Magasins */
+.team{position:relative;margin-top:var(--s5);aspect-ratio:21/8;border-radius:var(--radius);overflow:hidden}
+.team img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.team figcaption{position:absolute;left:var(--s3);bottom:var(--s3);background:#fff;padding:var(--s1) var(--s2);border-radius:var(--radius);font-size:.875rem;font-weight:700}
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s3)}
+.store{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1.1fr}
+.store-map{position:relative;display:block;min-height:280px;background:var(--mist);border-right:3px solid var(--navy)}
+.store-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.map-cta{position:absolute;left:var(--s2);bottom:var(--s2);background:var(--navy);color:#fff;font-size:.8125rem;font-weight:700;padding:6px var(--s2);border-radius:var(--radius);transition:background-color .2s var(--ease),color .2s var(--ease)}
+.store-map:hover .map-cta{background:var(--yellow);color:var(--navy)}
+.store-body{padding:var(--s3);display:flex;flex-direction:column;gap:var(--s2)}
+.store-tag{font-size:.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red)}
+.store h3{font-size:1.25rem}
+.store dl{display:grid;gap:var(--s1);font-size:.9375rem}
+.store dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.store dd{font-weight:600}
+.store dd a{text-decoration:none}
+.store dd a:hover{text-decoration:underline}
+.store .actions{margin-top:auto}
+.store .btn{min-height:44px;padding-inline:var(--s2);font-size:.9375rem}
+
+/* Pied de page */
+.footer{background:var(--navy);color:rgba(255,255,255,.8);padding-block:var(--s8) var(--s4)}
+.footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:var(--s6)}
+.footer .logo{background:#fff;display:inline-block;padding:var(--s1) var(--s2);border-radius:var(--radius)}
+.footer .logo img{height:32px}
+.footer p{font-size:.9375rem;margin:var(--s2) 0;max-width:36ch}
+.footer h4{color:#fff;font-size:.875rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--s2)}
+.footer ul{list-style:none;display:grid;gap:var(--s1);font-size:.9375rem}
+.footer ul a{text-decoration:none}
+.footer ul a:hover{color:var(--yellow)}
+.footer .legal{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid rgba(255,255,255,.15);font-size:.8125rem;color:rgba(255,255,255,.6)}
+
+/* Calculateur et devis */
+#devis{background:#fff}
+.dv-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin-top:var(--s5);align-items:start}
+.dv-card{background:var(--sand);border-radius:24px;padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3)}
+.dv-quote{background:var(--navy);color:#fff}
+.dv-card h3{display:flex;align-items:center;gap:12px;font-size:1.375rem;line-height:1.2}
+.dv-n{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--yellow);color:var(--navy);font-size:1rem;font-weight:800}
+.seg{display:flex;width:fit-content;max-width:100%;gap:4px;padding:4px;background:#fff;border-radius:var(--pill)}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;padding:8px 16px;border-radius:var(--pill);font-weight:700;font-size:.875rem;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.seg span:hover{background:var(--sand-2)}
+.seg input:checked + span{background:var(--navy);color:#fff}
+.seg input:focus-visible + span{outline:3px solid var(--yellow);outline-offset:2px}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}
+.dv-quote .fields{grid-template-columns:1fr 1fr}
+.fields[hidden]{display:none}
+.fields label{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:.8125rem;font-weight:700}
+.fields .full{grid-column:1/-1}
+.fields input,.fields select,.fields textarea{width:100%;min-height:46px;padding:10px 12px;font:500 1rem/1.4 "Noto Sans",sans-serif;color:var(--navy);background:#fff;border:2px solid transparent;border-radius:12px;transition:border-color .2s var(--ease);user-select:text;-webkit-user-select:text}
+.fields textarea{resize:vertical}
+.fields input:hover,.fields select:hover,.fields textarea:hover{border-color:var(--sand-2)}
+.fields input:focus,.fields select:focus,.fields textarea:focus{outline:none;border-color:var(--yellow)}
+.fields .check{flex-direction:row;align-items:center;gap:10px;grid-column:1/-1;font-weight:600;font-size:.9375rem;cursor:pointer}
+.fields .check input{width:20px;height:20px;min-height:0;padding:0;accent-color:var(--navy)}
+.result{display:grid;grid-template-columns:1fr 1.4fr;gap:var(--s2);padding:var(--s2) var(--s3);background:#fff;border-radius:16px}
+.result small{display:block;font-size:.75rem;font-weight:700;color:var(--muted)}
+.result b{font-size:1.5rem;line-height:1.3}
+.result .big b{font-size:2.25rem;background:linear-gradient(transparent 62%,rgba(240,171,0,.45) 62%)}
+.fine{font-size:.8125rem;color:var(--muted)}
+.dv-quote .fine{color:rgba(255,255,255,.7)}
+#to-devis{align-self:flex-start}
+.q-color{display:flex;align-items:center;gap:10px}
+.q-color i{flex:none;width:34px;height:46px;border-radius:6px;background:var(--qc,#fff);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.chip,.ccard{cursor:pointer}
+.chip:focus-visible,.ccard:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.toast{position:fixed;left:50%;bottom:24px;z-index:60;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 32px);padding:12px 20px;border-radius:var(--pill);background:var(--navy);color:#fff;font-weight:700;font-size:.9375rem;box-shadow:0 12px 32px rgba(3,30,69,.3);opacity:0;transform:translate(-50%,16px);pointer-events:none;transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast a{color:var(--yellow);white-space:nowrap}
+/* Barre d'appel mobile */
+.callbar{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .film{width:auto;flex-wrap:nowrap;overflow-x:auto;padding-inline:var(--gutter)}
+  .film [aria-hidden="true"]{display:none}
+}
+
+@media (max-width:1200px){
+  .head-actions .socials{display:none}
+  .menu .top{padding:0 10px}
+  .rail{display:none}
+}
+@media (max-width:980px){
+  .cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:var(--s1)}
+  .cards::-webkit-scrollbar{display:none}
+  .cards.rooms{grid-template-columns:none}
+  .ccard{scroll-snap-align:start}
+  .shelf{grid-auto-columns:42%}
+  .dv-grid{grid-template-columns:1fr}
+  #p-2026 .chips,#p-ext .chips{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .colls{grid-template-columns:1fr 1fr}
+  .swatch-card{top:auto;bottom:clamp(220px,40vh,320px);transform:rotate(3deg) scale(.85);transform-origin:right bottom}
+  :root{--header:116px}
+  .header .wrap{flex-wrap:wrap;align-content:center;gap:0 var(--s2)}
+  .brand{height:68px}
+  .header nav{order:3;width:calc(100% + 2 * var(--gutter));margin-inline:calc(-1 * var(--gutter));border-top:1px solid var(--line)}
+  .menu{overflow-x:auto;scrollbar-width:none;padding-inline:calc(var(--gutter) - 10px)}
+  .menu::-webkit-scrollbar{display:none}
+  .menu li{flex:none}
+  .menu .top{height:47px;white-space:nowrap}
+  .menu{justify-content:space-between}
+  .drop-in{grid-template-columns:1fr;padding:var(--s2) var(--gutter) var(--s3)}
+  .drop-fig{display:none}
+  .drop-links.rooms{grid-template-columns:1fr 1fr}
+  .jotun .grid,.serv-grid,.stores{grid-template-columns:1fr}
+  .jotun .ph{aspect-ratio:16/10}
+  .bento{grid-template-columns:1fr 1fr}
+  .bento .card:first-child{grid-column:1/-1}
+  .card{min-height:340px}
+  .collage{height:440px}
+  .team{aspect-ratio:16/9}
+  .footer .top{grid-template-columns:1fr 1fr}
+  .footer .top > :first-child{grid-column:1/-1}
+  .scroll-hint{display:none}
+}
+@media (max-width:640px){
+  .swatch-card{display:none}
+  .cards{grid-auto-columns:62%}
+  .shelf{grid-auto-columns:72%}
+  .dv-card{padding:var(--s3) var(--s2);border-radius:20px}
+  .fields{grid-template-columns:1fr 1fr}
+  .dv-quote .fields{grid-template-columns:1fr}
+  .result{padding:var(--s2)}
+  .result .big b{font-size:1.75rem}
+  .toast{bottom:84px}
+  .drop-links,.drop-links.rooms{grid-template-columns:1fr}
+  .menu .lg{display:none}
+  .menu .sm{display:inline}
+  .drop-links a{padding:10px 8px}
+  .menu .top{padding:0 4px;gap:3px;font-size:.875rem}
+  .menu .top svg{width:11px;height:11px}
+  .menu{padding-inline:calc(var(--gutter) - 4px)}
+  #p-2026 .chips,#p-ext .chips{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .themes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .theme{scroll-snap-align:start}
+  .tabs button{padding:10px 16px;font-size:.875rem}
+  .shelf-head{flex-wrap:wrap}
+  .prod{border-radius:24px 24px 0 0}
+  #services{border-radius:0 0 24px 24px}
+  body{padding-bottom:64px}
+  .head-actions .btn span{display:none}
+  .head-actions .btn{padding:0 14px}
+  .hero::before{background:linear-gradient(0deg,rgba(3,30,69,.95) 0%,rgba(3,30,69,.75) 50%,rgba(3,30,69,.25) 100%)}
+  .hero .wrap{padding-top:var(--s8)}
+  .strip b{font-size:.9375rem}
+  .strip > *{padding:var(--s2) var(--s2) var(--s3) 0}
+  .strip > * + *{padding-left:var(--s2)}
+  .figs{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr}
+  .store{grid-template-columns:1fr}
+  .store-map{min-height:200px;border-right:0;border-bottom:3px solid var(--navy)}
+  .collage{height:340px}
+  .footer .top{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:var(--s1);position:fixed;left:0;right:0;bottom:0;z-index:44;padding:var(--s1) var(--s1) calc(var(--s1) + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+  .callbar .btn{min-height:48px}
+  .wa-float{right:var(--s2);bottom:80px;padding:0;width:56px;justify-content:center}
+  .wa-float span{display:none}
+}
+/* Choix de la langue */
+.lang{display:inline-flex;gap:2px;padding:3px;background:#fff;border:1px solid var(--line);border-radius:var(--pill)}
+.lang button{min-width:34px;height:30px;padding:0 8px;border:0;border-radius:var(--pill);background:transparent;color:var(--navy);font:700 .8125rem/1 "Noto Sans",sans-serif;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+.lang button[data-lang="ar"]{font-family:"Noto Sans Arabic","Noto Sans",sans-serif;font-size:1rem}
+.lang button:hover{background:var(--sand-2)}
+.lang button:active{transform:scale(.94)}
+.lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+@media (max-width:640px){
+  .lang button{min-width:30px;height:28px;padding:0 6px;font-size:.75rem}
+  .head-actions{gap:var(--s1)}
+}
+@media (max-width:640px){
+  .brand{gap:10px}
+  .brand img{height:28px}
+  .header .wrap{gap:0 var(--s1)}
+  .head-actions .btn{width:44px;min-height:44px;padding:0}
+  .brand .sep,.brand .name span{display:none}
+}
+/* Arabe : police, pas d'espacement entre les lettres, lecture de droite à gauche */
+html[lang="ar"] body,html[lang="ar"] .btn,html[lang="ar"] .fields input,html[lang="ar"] .fields select,html[lang="ar"] .fields textarea{font-family:"Noto Sans Arabic","Noto Sans",sans-serif}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif;line-height:1.4}
+html[lang="ar"] body{line-height:1.75}
+html[lang="ar"] *{letter-spacing:0 !important;text-transform:none !important}
+html[lang="ar"] .kicker,html[lang="ar"] .drop-k,html[lang="ar"] .strip small,html[lang="ar"] .store-tag,html[lang="ar"] .store dt,html[lang="ar"] .footer h4{font-size:.875rem}
+html[dir="rtl"] .dir-ico{transform:scaleX(-1)}
+html[dir="rtl"] .drop-links .arr{transform:scaleX(-1) translateX(-6px)}
+html[dir="rtl"] .drop-links a:hover .arr,html[dir="rtl"] .drop-links a:focus-visible .arr{transform:scaleX(-1)}
+html[dir="rtl"] .skip{left:auto;right:-9999px}
+html[dir="rtl"] .skip:focus{left:auto;right:var(--s2)}
+html[dir="rtl"] .rail{left:auto;right:var(--s2)}
+html[dir="rtl"] .wa-float{right:auto;left:24px;padding:0 var(--s2) 0 var(--s3)}
+html[dir="rtl"] .scroll-hint{right:auto;left:var(--gutter)}
+html[dir="rtl"] .swatch-card{right:auto;left:var(--gutter);padding-right:var(--s2);padding-left:var(--s3);transform:rotate(-3deg)}
+html[dir="rtl"] .ccard .ph span{left:auto;right:10px}
+html[dir="rtl"] .drop-fig figcaption{left:auto;right:12px}
+html[dir="rtl"] .ph figcaption,html[dir="rtl"] .map-cta{left:auto;right:var(--s2)}
+html[dir="rtl"] .film figcaption{left:auto;right:var(--s1)}
+html[dir="rtl"] .team figcaption{left:auto;right:var(--s3)}
+html[dir="rtl"] .store-map{border-right:0;border-left:3px solid var(--navy)}
+html[dir="rtl"] .strip > * + *{padding-left:0;border-left:0;padding-right:var(--s3);border-right:1px solid rgba(255,255,255,.18)}
+html[dir="rtl"] .film{animation-name:film-rtl}
+@keyframes film-rtl{to{transform:translateX(50%)}}
+@media (max-width:980px){
+  html[dir="rtl"] .swatch-card{transform:rotate(-3deg) scale(.85);transform-origin:left bottom}
+  html[dir="rtl"] .store-map{border-left:0}
+}
+@media (max-width:640px){
+  html[dir="rtl"] .wa-float{left:var(--s2);padding:0}
+  html[dir="rtl"] .strip > * + *{padding-right:var(--s2)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#jotun">Aller au contenu</a>
+
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Jotun Muralux Sidi Bel Abbès, haut de page">
+      <img src="assets/jotun-logo.svg" alt="Jotun" width="124" height="36">
+      <span class="sep" aria-hidden="true"></span>
+      <span class="name"><b>MURALUX</b><span>Sidi Bel Abbès</span></span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="menu">
+        <li class="mm">
+          <a class="top" href="#couleurs" aria-expanded="false" aria-controls="dd-couleurs">Couleurs<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+          <div class="drop" id="dd-couleurs">
+            <div class="drop-in">
+              <div>
+                <p class="drop-k">Couleurs Jotun</p>
+                <ul class="drop-links plain">
+                  <li><a href="#couleurs" data-tab="t-2026"><span><b>Couleurs intérieures</b><small>La palette Jotun 2026, 24 teintes</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#couleurs" data-tab="t-ext"><span><b>Couleurs extérieures</b><small>Teintes pour façades</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#couleurs" data-tab="t-coll"><span><b>Collections de couleurs</b><small>Toutes les collections, 2021 à 2026</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                </ul>
+              </div>
+              <figure class="drop-fig"><img src="assets/img/couleurs/2951.jpg" alt="" loading="lazy"><figcaption>Jotun 2951 · Sophisticated Red</figcaption></figure>
+            </div>
+          </div>
+        </li>        <li class="mm">
+          <a class="top" href="#produits" aria-expanded="false" aria-controls="dd-produits">Produits<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+          <div class="drop" id="dd-produits">
+            <div class="drop-in">
+              <div>
+                <p class="drop-k">Peintures et outils</p>
+                <ul class="drop-links plain">
+                  <li><a href="#gamme" data-goshelf="shelf"><span><b>Peinture intérieure</b><small>Fenomastic et Lady</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#gamme" data-goshelf="shelf-ext"><span><b>Peinture extérieure</b><small>Jotashield</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#produits"><span><b>Outils de peinture</b><small>Rouleaux, pinceaux, accessoires</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#calc"><span><b>Calculateur de peinture</b><small>Combien de litres pour vos murs</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#quote"><span><b>Demande de devis</b><small>Envoyée sur WhatsApp en un clic</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#jotun"><span><b>La marque Jotun</b><small>Qualité norvégienne depuis 1926</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                </ul>
+              </div>
+              <figure class="drop-fig"><img src="assets/img/magasins/m2-outils-wonderwall.jpg" alt="" loading="lazy"><figcaption>En rayon chez Muralux</figcaption></figure>
+            </div>
+          </div>
+        </li>        <li class="mm">
+          <a class="top" href="#inspirations" aria-expanded="false" aria-controls="dd-inspiration">Inspiration<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+          <div class="drop" id="dd-inspiration">
+            <div class="drop-in">
+              <div>
+                <p class="drop-k">Idées de couleurs par pièce</p>
+                <ul class="drop-links rooms">
+                  <li><a href="#couleurs" data-tab="t-pieces" data-goroom="salon"><img src="assets/img/menu/salon.jpg" alt="" width="64" height="80" loading="lazy"><span><b>Salon</b><small>Les couleurs du salon</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#couleurs" data-tab="t-pieces" data-goroom="chambre"><img src="assets/img/menu/chambre.jpg" alt="" width="64" height="80" loading="lazy"><span><b>Chambre</b><small>Les couleurs de la chambre</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#couleurs" data-tab="t-pieces" data-goroom="cuisine"><img src="assets/img/menu/cuisine.jpg" alt="" width="64" height="80" loading="lazy"><span><b>Cuisine</b><small>Les couleurs de la cuisine</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#couleurs" data-tab="t-pieces" data-goroom="facade"><img src="assets/img/menu/facade.jpg" alt="" width="64" height="80" loading="lazy"><span><b>Façade</b><small>Les couleurs de la façade</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#inspirations"><img src="assets/img/menu/galerie.jpg" alt="" width="64" height="80" loading="lazy"><span><b>Galerie photos</b><small>Toutes nos inspirations</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                </ul>
+              </div>
+              
+            </div>
+          </div>
+        </li>        <li class="mm">
+          <a class="top" href="#services" aria-expanded="false" aria-controls="dd-services"><span class="lg">Nos services</span><span class="sm">Services</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+          <div class="drop" id="dd-services">
+            <div class="drop-in">
+              <div>
+                <p class="drop-k">Revendeur agréé Jotun · Équipe de professionnels</p>
+                <ul class="drop-links plain">
+                  <li><a href="#services"><span><b>Mise à la teinte Multicolor</b><small>Votre couleur préparée sur place</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#services"><span><b>Conseil couleur et produit</b><small>La bonne peinture pour chaque mur</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#services"><span><b>Nuancier et échantillons</b><small>Voir les couleurs en vrai</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                  <li><a href="#magasins"><span><b>Nos magasins</b><small>Cartes, photos et itinéraires</small></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+                </ul>
+              </div>
+              <div class="drop-stores">
+                <p class="drop-k">Nos 2 magasins à Sidi Bel Abbès</p>
+                <div class="ds">
+                  <b>Magasin 1 · Multicolor Center</b>
+                  <span>698J+2X5, Sidi Bel Abbès</span>
+                  <div class="ds-act"><a href="tel:+213560089395">0560 08 93 95</a><a href="https://www.google.com/maps/dir/?api=1&destination=35.2149426,-0.6175248" target="_blank" rel="noopener">Itinéraire ↗</a></div>
+                </div>
+                <div class="ds">
+                  <b>Magasin 2 · Route de Tessala</b>
+                  <span>685W+J75, route de Tessala</span>
+                  <div class="ds-act"><a href="tel:+213560311848">0560 31 18 48</a><a href="https://www.google.com/maps/dir/?api=1&destination=35.2090076,-0.6536928" target="_blank" rel="noopener">Itinéraire ↗</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>      </ul>
+    </nav>
+    <div class="head-actions">
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+        <button type="button" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">ع</button>
+      </div>      <div class="socials" aria-label="Réseaux sociaux">
+        <a class="soc soc-ig" href="https://www.instagram.com/jotun_sba" target="_blank" rel="noopener" aria-label="Instagram @jotun_sba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="soc soc-tt" href="https://www.tiktok.com/@muralux22" target="_blank" rel="noopener" aria-label="TikTok @muralux22"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" transform="translate(-.8 -.8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.300 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#FE2C55" transform="translate(.8 .8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#fff" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/></svg></a>
+        <a class="soc soc-fb" href="https://www.facebook.com/share/1CwGfPPBsi/" target="_blank" rel="noopener" aria-label="Facebook Muralux"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
+      </div>
+      <a class="btn btn-primary" href="tel:+213560089395" aria-label="Appeler Muralux">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>Appeler</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Accueil -->
+  <section class="hero" aria-label="Accueil">
+    <div class="hero-bg"><img src="assets/img/magasins/m2-salon-bleu.jpg" alt="" fetchpriority="high"></div>
+    <div class="swatch-card rv d3" aria-label="Couleur tendance Jotun 2026 : Pink Ambience 20362"><i aria-hidden="true"></i><div><small>Tendance 2026</small><b>Pink Ambience</b><span>Jotun 20362</span></div></div>
+    <div class="wrap">
+      <span class="badge rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+        Revendeur agréé Jotun · Sidi Bel Abbès
+      </span>
+      <h1 class="rv d1">Donnez à vos murs <span>la qualité Jotun.</span></h1>
+      <p class="lead rv d2">Peintures intérieures et extérieures, mise à la teinte, outils et conseil : tout est réuni dans nos deux magasins Muralux.</p>
+      <div class="actions rv d3">
+        <a class="btn btn-primary" href="#produits">Découvrir nos produits
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#magasins">Trouver un magasin</a>
+      </div>
+      <div class="strip rv d3">
+        <a href="tel:+213560089395"><small>Magasin 1 · Multicolor Center</small><b>0560 08 93 95</b></a>
+        <a href="tel:+213560311848"><small>Magasin 2 · Tessala</small><b>0560 31 18 48</b></a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#couleurs" aria-label="Descendre vers la suite"><i aria-hidden="true"></i>Défiler</a>
+    <svg class="drip" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path fill="#F6F0E6" d="M0 52 C120 40 220 62 360 50 C500 38 600 30 760 44 C900 56 1000 60 1120 46 C1240 32 1340 40 1440 30 V84 H0 Z"/></svg>
+  </section>
+
+  <!-- Couleurs -->
+  <section class="colors" id="couleurs">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <p class="kicker rv">Nos couleurs</p>
+          <h2 class="h2 rv d1">Toutes les couleurs Jotun, <span class="mark">préparées sur place</span>.</h2>
+        </div>
+        <a class="btn btn-outline rv d2" href="#magasins">Voir le nuancier en magasin</a>
+      </div>
+      <div class="tabs rv d1" role="tablist" aria-label="Couleurs Jotun">
+        <button type="button" role="tab" id="t-pieces" aria-controls="p-pieces" aria-selected="true">Par pièce</button>
+        <button type="button" role="tab" id="t-2026" aria-controls="p-2026" aria-selected="false" tabindex="-1">Palette 2026</button>
+        <button type="button" role="tab" id="t-ext" aria-controls="p-ext" aria-selected="false" tabindex="-1">Façades</button>
+        <button type="button" role="tab" id="t-coll" aria-controls="p-coll" aria-selected="false" tabindex="-1">Collections</button>
+      </div>
+
+      <div class="panel" id="p-pieces" role="tabpanel" aria-labelledby="t-pieces">
+        <div class="subtabs" aria-label="Choisir une pièce">
+          <button type="button" data-room="salon" aria-pressed="true">Salon</button>
+          <button type="button" data-room="chambre" aria-pressed="false">Chambre</button>
+          <button type="button" data-room="cuisine" aria-pressed="false">Cuisine</button>
+          <button type="button" data-room="facade" aria-pressed="false">Façade</button>
+        </div>
+        <div class="cards rooms" id="rooms">
+          <article class="ccard" data-room="salon" style="--c:#7B5953"><div class="ph"><img src="assets/img/couleurs/2951.jpg" alt="Salon peint en Jotun 2951 Sophisticated Red" loading="lazy"><span>Salon</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 2951</small><b>Sophisticated Red</b><em>Rouge profond</em></div></article>
+          <article class="ccard" data-room="salon" style="--c:#696D61"><div class="ph"><img src="assets/img/pieces/salon-7613.jpg" alt="Salon peint en Jotun 7613 Northern Mystic" loading="lazy"><span>Salon</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 7613</small><b>Northern Mystic</b><em>Vert profond</em></div></article>
+          <article class="ccard" data-room="salon" style="--c:#A59885"><div class="ph"><img src="assets/img/pieces/salon-12292.jpg" alt="Salon peint en Jotun 12292 Caramel Brown" loading="lazy"><span>Salon</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 12292</small><b>Caramel Brown</b><em>Beige caramel</em></div></article>
+          <article class="ccard" data-room="salon" style="--c:#927A5C"><div class="ph"><img src="assets/img/couleurs/1974.jpg" alt="Salon peint en Jotun 1974 Golden Walnut" loading="lazy"><span>Salon</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 1974</small><b>Golden Walnut</b><em>Brun doré</em></div></article>
+          <article class="ccard" data-room="chambre" style="--c:#A1ABA6"><div class="ph"><img src="assets/img/pieces/chambre-6378.jpg" alt="Chambre peint en Jotun 6378 Iconic" loading="lazy"><span>Chambre</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 6378</small><b>Iconic</b><em>Bleu-gris doux</em></div></article>
+          <article class="ccard" data-room="chambre" style="--c:#A09B7C"><div class="ph"><img src="assets/img/pieces/chambre-8493.jpg" alt="Chambre peint en Jotun 8493 Green Tea" loading="lazy"><span>Chambre</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 8493</small><b>Green Tea</b><em>Vert thé</em></div></article>
+          <article class="ccard" data-room="chambre" style="--c:#BDA69F"><div class="ph"><img src="assets/img/pieces/chambre-20054.jpg" alt="Chambre peint en Jotun 20054 Silky Pink" loading="lazy"><span>Chambre</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 20054</small><b>Silky Pink</b><em>Rose poudré</em></div></article>
+          <article class="ccard" data-room="chambre" style="--c:#C8936B"><div class="ph"><img src="assets/img/pieces/chambre-11220.jpg" alt="Chambre peint en Jotun 11220 Ochre Clay" loading="lazy"><span>Chambre</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 11220</small><b>Ochre Clay</b><em>Ocre argile</em></div></article>
+          <article class="ccard" data-room="cuisine" style="--c:#CFAF9C"><div class="ph"><img src="assets/img/couleurs/20362.jpg" alt="Cuisine peint en Jotun 20362 Pink Ambience" loading="lazy"><span>Cuisine</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 20362</small><b>Pink Ambience</b><em>Rose doux</em></div></article>
+          <article class="ccard" data-room="cuisine" style="--c:#B8A87F"><div class="ph"><img src="assets/img/pieces/cuisine-8284.jpg" alt="Cuisine peint en Jotun 8284 Olive" loading="lazy"><span>Cuisine</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 8284</small><b>Olive</b><em>Vert olive</em></div></article>
+          <article class="ccard" data-room="cuisine" style="--c:#E4C196"><div class="ph"><img src="assets/img/pieces/cuisine-11202.jpg" alt="Cuisine peint en Jotun 11202 Mild Ochre" loading="lazy"><span>Cuisine</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 11202</small><b>Mild Ochre</b><em>Ocre doux</em></div></article>
+          <article class="ccard" data-room="cuisine" style="--c:#968A66"><div class="ph"><img src="assets/img/pieces/cuisine-8597.jpg" alt="Cuisine peint en Jotun 8597 Seaweed Green" loading="lazy"><span>Cuisine</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 8597</small><b>Seaweed Green</b><em>Vert algue</em></div></article>
+          <article class="ccard" data-room="facade" style="--c:#F3F4EE"><div class="ph"><img src="assets/img/pieces/ext-jazzwhite.jpg" alt="Façade peinte en Jotun Jazz White" loading="lazy"><span>Façade</span></div><i aria-hidden="true"></i><div class="meta"><small>Jotun 7236</small><b>Jazz White</b><em>Peinture extérieure</em></div></article>
+          <article class="ccard" data-room="facade" style="--c:#E8E1D6"><div class="ph"><img src="assets/img/pieces/ext-flow.jpg" alt="Façade peinte en Jotun Flow" loading="lazy"><span>Façade</span></div><i class="nob" aria-hidden="true"></i><div class="meta"><small>Jotun 6235</small><b>Flow</b><em>Peinture extérieure</em></div></article>
+          <article class="ccard" data-room="facade" style="--c:#E8E1D6"><div class="ph"><img src="assets/img/pieces/ext-sand.jpg" alt="Façade peinte en Jotun Sand" loading="lazy"><span>Façade</span></div><i class="nob" aria-hidden="true"></i><div class="meta"><small>Jotun</small><b>Sand</b><em>Peinture extérieure</em></div></article>
+          <article class="ccard" data-room="facade" style="--c:#E8E1D6"><div class="ph"><img src="assets/img/pieces/ext-khajal.jpg" alt="Façade peinte en Jotun Khajal" loading="lazy"><span>Façade</span></div><i class="nob" aria-hidden="true"></i><div class="meta"><small>Jotun</small><b>Khajal</b><em>Peinture extérieure</em></div></article>
+        </div>
+      </div>
+
+      <div class="panel" id="p-2026" role="tabpanel" aria-labelledby="t-2026" hidden>
+        <div class="themes">
+          <article class="theme"><img src="assets/img/collections/2026-temps.jpg" alt="Univers Le passage du temps, palette Jotun 2026" loading="lazy"><div><small>Univers 1</small><b>Le passage du temps</b><em>Rouges et verts profonds, intemporels.</em></div></article>
+          <article class="theme"><img src="assets/img/collections/2026-silence.jpg" alt="Univers L'art du silence, palette Jotun 2026" loading="lazy"><div><small>Univers 2</small><b>L'art du silence</b><em>Tons clairs et beiges dorés, apaisants.</em></div></article>
+          <article class="theme"><img src="assets/img/collections/2026-joie.jpg" alt="Univers Vie joyeuse, palette Jotun 2026" loading="lazy"><div><small>Univers 3</small><b>Vie joyeuse</b><em>Verts feuillus, roses doux, tons terreux.</em></div></article>
+        </div>
+        <ul class="chips" aria-label="Les 24 couleurs de la palette Jotun 2026">
+          <li class="chip" style="--c:#CFAF9C"><i aria-hidden="true"></i><small>20362</small><b>Pink Ambience</b></li>
+          <li class="chip" style="--c:#7B5953"><i aria-hidden="true"></i><small>2951</small><b>Sophisticated Red</b></li>
+          <li class="chip" style="--c:#524240"><i aria-hidden="true"></i><small>2149</small><b>Coffee</b></li>
+          <li class="chip" style="--c:#927A5C"><i aria-hidden="true"></i><small>1974</small><b>Golden Walnut</b></li>
+          <li class="chip" style="--c:#696D61"><i aria-hidden="true"></i><small>7613</small><b>Northern Mystic</b></li>
+          <li class="chip" style="--c:#A09B7C"><i aria-hidden="true"></i><small>8493</small><b>Green Tea</b></li>
+          <li class="chip" style="--c:#CEBDA2"><i aria-hidden="true"></i><small>1303</small><b>Observe</b></li>
+          <li class="chip" style="--c:#E1D6C1"><i aria-hidden="true"></i><small>12313</small><b>Soft Dunes</b></li>
+          <li class="chip" style="--c:#A1ABA6"><i aria-hidden="true"></i><small>6378</small><b>Iconic</b></li>
+          <li class="chip" style="--c:#8C9893"><i aria-hidden="true"></i><small>6379</small><b>Cityscape</b></li>
+          <li class="chip" style="--c:#5F817E"><i aria-hidden="true"></i><small>6194</small><b>Wild Ivy</b></li>
+          <li class="chip" style="--c:#DDCEA5"><i aria-hidden="true"></i><small>1965</small><b>Ginger Tea</b></li>
+          <li class="chip" style="--c:#ECE8D7"><i aria-hidden="true"></i><small>1625</small><b>Soul</b></li>
+          <li class="chip" style="--c:#D2C8B5"><i aria-hidden="true"></i><small>12308</small><b>Unbleached</b></li>
+          <li class="chip" style="--c:#BEB19C"><i aria-hidden="true"></i><small>12300</small><b>Hazelnut Beige</b></li>
+          <li class="chip" style="--c:#A59885"><i aria-hidden="true"></i><small>12292</small><b>Caramel Brown</b></li>
+          <li class="chip" style="--c:#E4DBC5"><i aria-hidden="true"></i><small>12079</small><b>Gleam</b></li>
+          <li class="chip" style="--c:#D9CCAF"><i aria-hidden="true"></i><small>12080</small><b>Soft Radiance</b></li>
+          <li class="chip" style="--c:#887760"><i aria-hidden="true"></i><small>10963</small><b>Golden Bronze</b></li>
+          <li class="chip" style="--c:#B8A87F"><i aria-hidden="true"></i><small>8284</small><b>Olive</b></li>
+          <li class="chip" style="--c:#968A66"><i aria-hidden="true"></i><small>8597</small><b>Seaweed Green</b></li>
+          <li class="chip" style="--c:#BDA69F"><i aria-hidden="true"></i><small>20054</small><b>Silky Pink</b></li>
+          <li class="chip" style="--c:#C8936B"><i aria-hidden="true"></i><small>11220</small><b>Ochre Clay</b></li>
+          <li class="chip" style="--c:#E4C196"><i aria-hidden="true"></i><small>11202</small><b>Mild Ochre</b></li>
+        </ul>
+      </div>
+
+      <div class="panel" id="p-ext" role="tabpanel" aria-labelledby="t-ext" hidden>
+        <p class="panel-lead">Une sélection parmi les 519 couleurs extérieures Jotun, pour les peintures Jotashield.</p>
+        <ul class="chips" aria-label="Couleurs extérieures Jotun">
+          <li class="chip" style="--c:#F3F4EE"><i aria-hidden="true"></i><small>7236</small><b>Jazz White</b></li>
+          <li class="chip" style="--c:#E8E2D4"><i aria-hidden="true"></i><small>1281</small><b>Pearl Beige</b></li>
+          <li class="chip" style="--c:#F2E2C1"><i aria-hidden="true"></i><small>0118</small><b>Persian Pearl</b></li>
+          <li class="chip" style="--c:#E9D8B8"><i aria-hidden="true"></i><small>1012</small><b>Wild Rice</b></li>
+          <li class="chip" style="--c:#DBCAB5"><i aria-hidden="true"></i><small>0568</small><b>Wood Smoke</b></li>
+          <li class="chip" style="--c:#D5C9AD"><i aria-hidden="true"></i><small>0565</small><b>Casablanca Clay</b></li>
+          <li class="chip" style="--c:#C5BCAB"><i aria-hidden="true"></i><small>1141</small><b>Omani Silver</b></li>
+          <li class="chip" style="--c:#AFA99C"><i aria-hidden="true"></i><small>0394</small><b>Soft Grey</b></li>
+          <li class="chip" style="--c:#D9B389"><i aria-hidden="true"></i><small>1246</small><b>Chateau</b></li>
+          <li class="chip" style="--c:#D5AD8E"><i aria-hidden="true"></i><small>1029</small><b>Coppertone</b></li>
+          <li class="chip" style="--c:#BAA08A"><i aria-hidden="true"></i><small>10573</small><b>Cairo</b></li>
+          <li class="chip" style="--c:#CBA68F"><i aria-hidden="true"></i><small>20116</small><b>My Beirut</b></li>
+          <li class="chip" style="--c:#C48F73"><i aria-hidden="true"></i><small>20157</small><b>One Colour</b></li>
+          <li class="chip" style="--c:#B48368"><i aria-hidden="true"></i><small>2087</small><b>Roma</b></li>
+          <li class="chip" style="--c:#9E6E63"><i aria-hidden="true"></i><small>2111</small><b>Burned Terracotta</b></li>
+          <li class="chip" style="--c:#93897C"><i aria-hidden="true"></i><small>10254</small><b>Brown Earth</b></li>
+          <li class="chip" style="--c:#C4C7B1"><i aria-hidden="true"></i><small>7038</small><b>Dusk Green</b></li>
+          <li class="chip" style="--c:#66899C"><i aria-hidden="true"></i><small>4098</small><b>Sky Safari</b></li>
+        </ul>
+      </div>
+
+      <div class="panel" id="p-coll" role="tabpanel" aria-labelledby="t-coll" hidden>
+        <p class="panel-lead">Chaque année, Jotun crée une nouvelle collection. Retrouvez-les toutes sur le nuancier, en magasin.</p>
+        <div class="colls">
+          <article class="coll"><img src="assets/img/salon-2026.jpg" alt="Collection de couleurs Jotun Espaces Inspirés 2026" loading="lazy"><div><small>Collection 2026</small><b>Espaces Inspirés</b><em>24 couleurs, 3 univers</em></div></article>
+          <article class="coll"><img src="assets/img/collections/2025.jpg" alt="Collection de couleurs Jotun Nuances 2025" loading="lazy"><div><small>Collection 2025</small><b>Nuances</b></div></article>
+          <article class="coll"><img src="assets/img/collections/2024.jpg" alt="Collection de couleurs Jotun Canvas 2024" loading="lazy"><div><small>Collection 2024</small><b>Canvas</b></div></article>
+          <article class="coll"><img src="assets/img/collections/2023.jpg" alt="Collection de couleurs Jotun Stories 2023" loading="lazy"><div><small>Collection 2023</small><b>Stories</b></div></article>
+          <article class="coll"><img src="assets/img/collections/2022.jpg" alt="Collection de couleurs Jotun Together 2022" loading="lazy"><div><small>Collection 2022</small><b>Together</b></div></article>
+          <article class="coll"><img src="assets/img/collections/2021.jpg" alt="Collection de couleurs Jotun Rediscover 2021" loading="lazy"><div><small>Collection 2021</small><b>Rediscover</b></div></article>
+        </div>
+      </div>
+
+      <p class="note rv"><b>Couleurs et photos : Jotun (jotun.com/dz-fr).</b> Les couleurs à l'écran sont indicatives : vérifiez toujours sur le nuancier en magasin.</p>
+    </div>
+  </section>
+
+  <!-- Jotun -->
+  <section class="jotun" id="jotun">
+    <div class="wrap grid">
+      <div>
+        <p class="kicker rv">La marque</p>
+        <h2 class="h2 rv d1">Jotun protège et embellit depuis 1926.</h2>
+        <p class="lead rv d2">Fabricant norvégien, Jotun est l'un des leaders mondiaux de la peinture : maisons, bâtiments, navires et grands ouvrages.</p>
+        <div class="rv d3">
+          <div class="figs">
+            <div><b>1926</b><span>Création, Norvège</span></div>
+            <div><b>100+</b><span>Pays</span></div>
+            <div><b>40</b><span>Usines</span></div>
+            <div><b>4</b><span>Métiers</span></div>
+          </div>
+          <ul class="points">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2l-6-10V3"/></svg><span><b>Recherche :</b> un grand centre de R&amp;D en Norvège.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg><span><b>Testée à l'extrême :</b> station d'essai au-delà du cercle polaire.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><span><b>Même qualité partout :</b> une norme HSE dans toutes ses usines.</span></li>
+          </ul>
+          <p class="src">Source : jotun.com</p>
+        </div>
+      </div>
+      <figure class="ph rv d1">
+        <img src="assets/img/hero-salon.jpg" alt="Intérieur peint avec un pot Fenomastic Wonderwall Lux de Jotun" loading="lazy" style="object-position:70% center">
+        <figcaption>Fenomastic Wonderwall Lux</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section class="prod" id="produits">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="kicker rv">Nos produits</p>
+          <h2 class="h2 rv d1">Tout pour peindre, <span class="mark">dans nos magasins</span>.</h2>
+        </div>
+        <a class="btn btn-outline rv d2" href="#couleurs">Voir les couleurs 2026</a>
+      </div>
+      <div class="bento">
+        <article class="card rv">
+          <img src="assets/img/magasins/m2-salon-vert.jpg" alt="Salon aux murs vert sauge" loading="lazy">
+          <span class="tag">Intérieur</span>
+          <h3>Fenomastic &amp; Lady Design</h3>
+          <p>Mat, soyeux ou décoratif, facile à nettoyer.</p>
+          <ul><li>Wonderwall Lux</li><li>Rich Matt</li><li>Hygiene</li><li>Effets déco</li></ul>
+        </article>
+        <article class="card rv d1">
+          <img src="assets/img/villa-colourlast.jpg" alt="Villa peinte avec Jotashield" loading="lazy">
+          <span class="tag">Extérieur</span>
+          <h3>Jotashield</h3>
+          <p>Façades protégées du soleil et de la poussière.</p>
+          <ul><li>Lisse</li><li>Texture</li><li>Apprêt</li></ul>
+        </article>
+        <article class="card rv d2">
+          <img src="assets/img/magasins/m2-outils-wonderwall.jpg" alt="Rayon outils de peinture et présentoir Jotun Wonderwall Lux en magasin" loading="lazy" style="object-position:80% center">
+          <span class="tag">Outils</span>
+          <h3>Le matériel du peintre</h3>
+          <p>Rouleaux, pinceaux, spatules et accessoires.</p>
+        </article>
+      </div>
+      <div class="shelf-head rv" id="gamme">
+        <div>
+          <h3>La gamme Jotun en magasin</h3>
+          <div class="subtabs" aria-label="Choisir une gamme">
+            <button type="button" data-shelf="shelf" aria-pressed="true">Intérieur · 8</button>
+            <button type="button" data-shelf="shelf-ext" aria-pressed="false">Extérieur · 5</button>
+          </div>
+        </div>
+        <div class="shelf-nav">
+          <button type="button" data-dir="-1" aria-label="Produits précédents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" data-dir="1" aria-label="Produits suivants"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="shelf rv d1" id="shelf" tabindex="0" aria-label="Gamme intérieure Jotun">
+        <article class="pcard"><div class="pic" style="--tint:#E1D6C1"><img src="assets/img/produits/wonderwall-lux.jpg" alt="Pot Fenomastic Wonderwall Lux" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Fenomastic Wonderwall Lux</h4><p>Mat lisse, aussi lessivable qu'une satinée.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#D9E2DC"><img src="assets/img/produits/hygiene.jpg" alt="Pot Fenomastic Hygiene" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Fenomastic Hygiene</h4><p>Antibactérienne et antifongique.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#CEBDA2"><img src="assets/img/produits/rich-matt.jpg" alt="Pot Fenomastic My Home Rich Matt" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Fenomastic My Home Rich Matt</h4><p>Mat et lisse, bonne lavabilité.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#D7DDE6"><img src="assets/img/produits/smooth-silk.jpg" alt="Pot Fenomastic My Home Smooth Silk" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Fenomastic My Home Smooth Silk</h4><p>Finition soyeuse, couleurs précises.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#CFAF9C"><img src="assets/img/produits/royal-velvet.jpg" alt="Pot Lady Design Royal Velvet" loading="lazy"></div><div class="txt"><small>Effet spécial</small><h4>Lady Design Royal Velvet</h4><p>Finition velours doux.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#E4D9C7"><img src="assets/img/produits/romano.jpg" alt="Pot Lady Design Romano" loading="lazy"></div><div class="txt"><small>Effet spécial</small><h4>Lady Design Romano</h4><p>Effet romain classique, scintillant.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#E8E1D6"><img src="assets/img/produits/pearl.jpg" alt="Pot Lady Design Pearl" loading="lazy"></div><div class="txt"><small>Effet spécial</small><h4>Lady Design Pearl</h4><p>Finition nacrée.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#C9B8A6"><img src="assets/img/produits/touch-of-suede.jpg" alt="Pot Lady Design Touch of Suede" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Lady Design Touch of Suede</h4><p>Effet daim brossé, mat unique.</p></div></article>
+      </div>
+      <div class="shelf" id="shelf-ext" tabindex="0" aria-label="Gamme extérieure Jotun" hidden>
+        <article class="pcard"><div class="pic" style="--tint:#E8E2D4"><img src="assets/img/produits/eterna.jpg" alt="Pot Jotashield Eterna" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Jotashield Eterna</h4><p>Couleurs qui ne fanent pas, anti-poussière.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#D9B389"><img src="assets/img/produits/colourlast.jpg" alt="Pot Jotashield ColourLast Matt" loading="lazy"></div><div class="txt"><small>Finition</small><h4>Jotashield ColourLast Matt</h4><p>Couleur durable, protection du béton.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#C4C7B1"><img src="assets/img/produits/tex.jpg" alt="Pot Jotashield Tex Ultra" loading="lazy"></div><div class="txt"><small>Texture</small><h4>Jotashield Tex Ultra</h4><p>La texture extérieure la plus durable.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#DBCAB5"><img src="assets/img/produits/tex.jpg" alt="Pot Jotashield Tex Medium" loading="lazy"></div><div class="txt"><small>Texture</small><h4>Jotashield Tex Medium</h4><p>Look moderne, protection contre les fissures.</p></div></article>
+        <article class="pcard"><div class="pic" style="--tint:#E4DBC5"><img src="assets/img/produits/tex.jpg" alt="Pot Jotashield Alkali Resistant Primer" loading="lazy"></div><div class="txt"><small>Apprêt</small><h4>Jotashield Alkali Resistant Primer</h4><p>Résiste aux alcalis, renforce le béton.</p></div></article>
+      </div>
+      <p class="note">Source : jotun.com/dz-fr. Demandez la disponibilité de chaque produit en magasin.</p>
+    </div>
+  </section>
+
+  <!-- Calculateur et devis -->
+  <section id="devis">
+    <div class="wrap">
+      <p class="kicker rv">Calcul et devis</p>
+      <h2 class="h2 rv d1">Combien de peinture ? <span class="mark">Calculez, puis demandez</span>.</h2>
+      <div class="dv-grid">
+        <form class="dv-card rv" id="calc" novalidate>
+          <h3><span class="dv-n">1</span>Calculateur de peinture</h3>
+          <div class="seg" role="radiogroup" aria-label="Mode de calcul">
+            <label><input type="radio" name="mode" value="piece" checked><span>Une pièce</span></label>
+            <label><input type="radio" name="mode" value="surface"><span>Je connais la surface</span></label>
+          </div>
+          <div class="fields" data-for="piece">
+            <label>Longueur (m)<input type="number" inputmode="decimal" min="0" step="0.1" id="c-l" value="4"></label>
+            <label>Largeur (m)<input type="number" inputmode="decimal" min="0" step="0.1" id="c-w" value="3.5"></label>
+            <label>Hauteur (m)<input type="number" inputmode="decimal" min="0" step="0.1" id="c-h" value="2.8"></label>
+            <label>Portes<input type="number" inputmode="numeric" min="0" step="1" id="c-d" value="1"></label>
+            <label>Fenêtres<input type="number" inputmode="numeric" min="0" step="1" id="c-f" value="1"></label>
+            <label class="check"><input type="checkbox" id="c-ceil"><span>Peindre aussi le plafond</span></label>
+          </div>
+          <div class="fields" data-for="surface" hidden>
+            <label class="full">Surface à peindre (m²)<input type="number" inputmode="decimal" min="0" step="1" id="c-s" value="40"></label>
+          </div>
+          <div class="fields">
+            <label class="full">Produit Jotun
+              <select id="c-p">
+                <optgroup label="Intérieur">
+                  <option value="Fenomastic Wonderwall Lux" data-rate="10">Fenomastic Wonderwall Lux · 10 m²/L</option>
+                  <option value="Fenomastic My Home Rich Matt" data-rate="10.3">Fenomastic My Home Rich Matt · 10,3 m²/L</option>
+                  <option value="Fenomastic My Home Smooth Silk" data-rate="9.06">Fenomastic My Home Smooth Silk · 9,06 m²/L</option>
+                  <option value="Fenomastic Hygiene" data-rate="7.725">Fenomastic Hygiene · 7,7 m²/L</option>
+                  <option value="Lady Design Royal Velvet" data-rate="9">Lady Design Royal Velvet · 9 m²/L</option>
+                </optgroup>
+                <optgroup label="Extérieur">
+                  <option value="Jotashield Eterna" data-rate="8.5">Jotashield Eterna · 8,5 m²/L</option>
+                  <option value="Jotashield ColourLast Matt" data-rate="8.25">Jotashield ColourLast Matt · 8,25 m²/L</option>
+                  <option value="Jotashield Tex Ultra" data-rate="3.3">Jotashield Tex Ultra · 3,3 m²/L</option>
+                  <option value="Jotashield Tex Medium" data-rate="3">Jotashield Tex Medium · 3 m²/L</option>
+                </optgroup>
+              </select>
+            </label>
+            <label>Nombre de couches
+              <select id="c-n"><option value="1">1 couche</option><option value="2" selected>2 couches</option><option value="3">3 couches</option></select>
+            </label>
+          </div>
+          <div class="result" aria-live="polite">
+            <div><small>Surface</small><b id="r-s">0 m²</b></div>
+            <div class="big"><small>Peinture estimée</small><b id="r-l">0 L</b></div>
+          </div>
+          <p class="fine" id="r-note">Rendements officiels Jotun (jotun.com/dz-fr). Porte comptée 2 m², fenêtre 1,5 m². Résultat indicatif : nous vous confirmons la quantité en magasin.</p>
+          <button type="button" class="btn btn-outline" id="to-devis">Utiliser ce calcul pour mon devis
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <form class="dv-card dv-quote rv d1" id="quote">
+          <h3><span class="dv-n">2</span>Demande de devis sur WhatsApp</h3>
+          <div class="fields">
+            <label>Votre prénom<input type="text" id="q-name" autocomplete="given-name" placeholder="Facultatif"></label>
+            <label>Magasin
+              <select id="q-shop"><option>Magasin 1 · Multicolor Center</option><option>Magasin 2 · Route de Tessala</option></select>
+            </label>
+            <label class="full">Produit
+              <select id="q-p">
+                <optgroup label="Intérieur">
+                  <option value="Fenomastic Wonderwall Lux" data-rate="10">Fenomastic Wonderwall Lux</option>
+                  <option value="Fenomastic My Home Rich Matt" data-rate="10.3">Fenomastic My Home Rich Matt</option>
+                  <option value="Fenomastic My Home Smooth Silk" data-rate="9.06">Fenomastic My Home Smooth Silk</option>
+                  <option value="Fenomastic Hygiene" data-rate="7.725">Fenomastic Hygiene</option>
+                  <option value="Lady Design Royal Velvet" data-rate="9">Lady Design Royal Velvet</option>
+                </optgroup>
+                <optgroup label="Extérieur">
+                  <option value="Jotashield Eterna" data-rate="8.5">Jotashield Eterna</option>
+                  <option value="Jotashield ColourLast Matt" data-rate="8.25">Jotashield ColourLast Matt</option>
+                  <option value="Jotashield Tex Ultra" data-rate="3.3">Jotashield Tex Ultra</option>
+                  <option value="Jotashield Tex Medium" data-rate="3">Jotashield Tex Medium</option>
+                </optgroup>
+                <optgroup label="Autre"><option value="Je ne sais pas encore, conseillez-moi">Je ne sais pas encore, conseillez-moi</option></optgroup>
+              </select>
+            </label>
+            <label class="full">Couleur
+              <span class="q-color"><i id="q-sw" aria-hidden="true"></i><input type="text" id="q-c" list="q-colors" placeholder="Ex. 20362 Pink Ambience"></span>
+              <datalist id="q-colors"></datalist>
+            </label>
+            <label>Quantité (litres)<input type="number" inputmode="decimal" min="0" step="0.5" id="q-l" placeholder="Ex. 18"></label>
+            <label>Surface (m²)<input type="number" inputmode="decimal" min="0" step="1" id="q-s" placeholder="Facultatif"></label>
+            <label class="full">Message<textarea id="q-m" rows="3" placeholder="Pièce, état des murs, date souhaitée..."></textarea></label>
+          </div>
+          <button type="submit" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
+            Envoyer ma demande sur WhatsApp
+          </button>
+          <p class="fine">Astuce : touchez une couleur sur le site pour l'ajouter ici. Votre demande s'ouvre dans WhatsApp, prête à envoyer au 0560 08 93 95. Rien n'est envoyé sans votre accord.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap serv-grid">
+      <div>
+        <p class="kicker rv">Nos services</p>
+        <h2 class="h2 rv d1">On vous accompagne, <span class="mark">du choix au chantier</span>.</h2>
+        <ul class="serv rv d2">
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2a2 2 0 0 0-1.4 3.4A2 2 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12" cy="7" r="1.2" fill="currentColor"/><circle cx="16.5" cy="10.5" r="1.2" fill="currentColor"/></svg></span><div><h3>Mise à la teinte Multicolor</h3><p>Votre couleur préparée sur place, au magasin 1.</p></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><h3>Conseil couleur et produit</h3><p>La bonne peinture pour chaque mur, chaque pièce.</p></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span><div><h3>Nuancier et échantillons</h3><p>Voyez les couleurs et les finitions en vrai.</p></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><h3>Suivi de votre projet</h3><p>Une équipe joignable par téléphone et WhatsApp.</p></div></li>
+        </ul>
+      </div>
+      <div class="collage">
+        <figure class="ph rv"><img src="assets/img/magasins/m1-nuancier.jpg" alt="Mur de nuancier Jotun en magasin" loading="lazy"></figure>
+        <figure class="ph rv d1"><img src="assets/img/magasins/m2-showroom.jpg" alt="Showroom Jotun Muralux" loading="lazy"></figure>
+        <figure class="ph rv d2"><img src="assets/img/magasins/m1-pots.jpg" alt="Pots de peinture Jotun en stock" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inspirations -->
+  <section class="insp" id="inspirations">
+    <div class="wrap">
+      <p class="kicker rv">Inspirations</p>
+      <h2 class="h2 rv d1">Des idées de couleurs pour chaque pièce.</h2>
+      <p class="lead rv d2">Salons, chambres et façades : passez la souris sur une photo pour l'arrêter.</p>
+    </div>
+    <div class="film" id="film">
+      <figure><img src="assets/img/magasins/m2-salon-bleu.jpg" alt="Salon bleu nuit" loading="lazy"><figcaption>Salon bleu nuit</figcaption></figure>
+      <figure><img src="assets/img/chambre.jpg" alt="Chambre" loading="lazy"><figcaption>Chambre</figcaption></figure>
+      <figure><img src="assets/img/villa-tex.jpg" alt="Façade Jotashield Tex" loading="lazy"><figcaption>Façade Jotashield Tex</figcaption></figure>
+      <figure><img src="assets/img/magasins/m2-gris.jpg" alt="Salon gris" loading="lazy"><figcaption>Salon gris</figcaption></figure>
+      <figure><img src="assets/img/salon-2026.jpg" alt="Tendance 2026" loading="lazy"><figcaption>Tendance 2026</figcaption></figure>
+      <figure><img src="assets/img/magasins/m2-moulures.jpg" alt="Moulures et blanc" loading="lazy"><figcaption>Moulures et blanc</figcaption></figure>
+      <figure><img src="assets/img/cuisine-2026.jpg" alt="Cuisine 2026" loading="lazy"><figcaption>Cuisine 2026</figcaption></figure>
+      <figure><img src="assets/img/magasins/m2-chambre.jpg" alt="Chambre douce" loading="lazy"><figcaption>Chambre douce</figcaption></figure>
+      <figure><img src="assets/img/facade.jpg" alt="Maison" loading="lazy"><figcaption>Maison</figcaption></figure>
+      <figure><img src="assets/img/magasins/m2-salon-vert.jpg" alt="Salon vert sauge" loading="lazy"><figcaption>Salon vert sauge</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Magasins -->
+  <section id="magasins">
+    <div class="wrap">
+      <p class="kicker rv">Nos magasins</p>
+      <h2 class="h2 rv d1">Venez nous voir. Touchez la carte pour l'itinéraire.</h2>
+      <figure class="team rv d2">
+        <img src="assets/img/magasins/m2-equipe.jpg" alt="L'équipe Muralux devant le magasin Jotun de la route de Tessala" loading="lazy">
+        <figcaption>L'équipe Muralux · Route de Tessala</figcaption>
+      </figure>
+      <div class="stores">
+        <article class="store rv">
+          <a class="store-map" href="https://www.google.com/maps/dir/?api=1&destination=35.2149426,-0.6175248" target="_blank" rel="noopener" aria-label="Itinéraire vers Muralux 1 dans Google Maps">
+            <iframe title="Carte Muralux 1" tabindex="-1" aria-hidden="true" loading="lazy" src="https://maps.google.com/maps?q=35.2149426,-0.6175248&z=16&hl=fr&output=embed"></iframe>
+            <span class="map-cta">Itinéraire ↗</span>
+          </a>
+          <div class="store-body">
+            <div><span class="store-tag">Magasin 1 · Multicolor Center</span><h3>Jotun Muralux</h3></div>
+            <dl>
+              <div><dt>Adresse</dt><dd>698J+2X5, Sidi Bel Abbès</dd></div>
+              <div><dt>Téléphone et WhatsApp</dt><dd><a href="tel:+213560089395">0560 08 93 95</a></dd></div>
+            </dl>
+            <div class="actions">
+              <a class="btn btn-primary" href="tel:+213560089395">Appeler</a>
+              <a class="btn btn-wa" href="https://wa.me/213560089395?text=Bonjour%20Muralux%2C%20je%20souhaite%20un%20renseignement%20sur%20les%20peintures%20Jotun." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </article>
+        <article class="store rv d1">
+          <a class="store-map" href="https://www.google.com/maps/dir/?api=1&destination=35.2090076,-0.6536928" target="_blank" rel="noopener" aria-label="Itinéraire vers Muralux 2 dans Google Maps">
+            <iframe title="Carte Muralux 2" tabindex="-1" aria-hidden="true" loading="lazy" src="https://maps.google.com/maps?q=35.2090076,-0.6536928&z=16&hl=fr&output=embed"></iframe>
+            <span class="map-cta">Itinéraire ↗</span>
+          </a>
+          <div class="store-body">
+            <div><span class="store-tag">Magasin 2 · Route de Tessala</span><h3>Jotun Muralux 2</h3></div>
+            <dl>
+              <div><dt>Adresse</dt><dd>685W+J75, route de Tessala</dd></div>
+              <div><dt>Téléphone</dt><dd><a href="tel:+213560311848">0560 31 18 48</a></dd></div>
+            </dl>
+            <div class="actions">
+              <a class="btn btn-primary" href="tel:+213560311848">Appeler</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <span class="logo"><img src="assets/jotun-logo.svg" alt="Jotun" width="110" height="32"></span>
+        <p>Muralux, revendeur agréé Jotun à Sidi Bel Abbès. Deux magasins pour vous servir.</p>
+        <div class="socials">
+          <a class="soc soc-ig" href="https://www.instagram.com/jotun_sba" target="_blank" rel="noopener" aria-label="Instagram @jotun_sba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a class="soc soc-tt" href="https://www.tiktok.com/@muralux22" target="_blank" rel="noopener" aria-label="TikTok @muralux22"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" transform="translate(-.8 -.8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#FE2C55" transform="translate(.8 .8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#fff" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/></svg></a>
+          <a class="soc soc-fb" href="https://www.facebook.com/share/1CwGfPPBsi/" target="_blank" rel="noopener" aria-label="Facebook Muralux"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Le site</h4>
+        <ul>
+          <li><a href="#couleurs">Nos couleurs</a></li>
+          <li><a href="#jotun">La marque Jotun</a></li>
+          <li><a href="#produits">Nos produits</a></li>
+          <li><a href="#services">Nos services</a></li>
+          <li><a href="#inspirations">Inspirations</a></li>
+          <li><a href="#magasins">Nos magasins</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Magasin 1 : <a href="tel:+213560089395">0560 08 93 95</a></li>
+          <li>Magasin 2 : <a href="tel:+213560311848">0560 31 18 48</a></li>
+          <li><a href="https://wa.me/213560089395" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© <span id="y">2026</span> Muralux, revendeur agréé Jotun · Jotun et le logo Jotun sont des marques de Jotun A/S. Photos : © Jotun et Muralux.</p>
+  </div>
+</footer>
+
+<!-- Rail fixe : réseaux + appel, visible pendant le défilement -->
+<aside class="rail" id="rail" aria-label="Contact rapide">
+  <a class="tel" href="tel:+213560089395" aria-label="Appeler le magasin 1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <div class="socials">
+    <a class="soc soc-ig" href="https://www.instagram.com/jotun_sba" target="_blank" rel="noopener" aria-label="Instagram @jotun_sba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a class="soc soc-tt" href="https://www.tiktok.com/@muralux22" target="_blank" rel="noopener" aria-label="TikTok @muralux22"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25F4EE" transform="translate(-.8 -.8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#FE2C55" transform="translate(.8 .8)" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/><path fill="#fff" d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v2.7c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.5-6.9 5.9-2.6-.4-4.6-2.7-4.6-5.4 0-3.4 3.1-6 6.5-5.4v2.9c-.4-.1-.8-.2-1.2-.1-1.3.1-2.4 1.3-2.3 2.7.1 1.4 1.3 2.5 2.7 2.4 1.4-.1 2.4-1.2 2.4-2.6V3h3.4z"/></svg></a>
+    <a class="soc soc-fb" href="https://www.facebook.com/share/1CwGfPPBsi/" target="_blank" rel="noopener" aria-label="Facebook Muralux"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
+  </div>
+</aside>
+
+<div class="callbar">
+  <a class="btn btn-primary" href="tel:+213560089395">Appeler</a>
+  <a class="btn btn-outline" href="#magasins">Itinéraire</a>
+</div>
+
+<a class="wa-float" href="https://wa.me/213560089395?text=Bonjour%20Muralux%2C%20je%20souhaite%20un%20renseignement%20sur%20les%20peintures%20Jotun." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1 1 .5 1.9 1.1 2.7 1.1 1.6 2.5 2.9 4.3 3.7 1.5.6 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.100.1-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script>
+{
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // Bande de photos : copie de la série pour une boucle continue
+  // Onglets couleurs
+  const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
+  const pick = tab => {
+    tabs.forEach(x => {
+      const on = x === tab, panel = document.getElementById(x.getAttribute('aria-controls'));
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      panel.hidden = !on; panel.classList.toggle('show', on);
+    });
+  };
+  tabs.forEach((x, i) => {
+    x.addEventListener('click', () => pick(x));
+    x.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); e.preventDefault();
+    });
+  });
+  // Pièces
+  const roomBtns = document.querySelectorAll('[data-room]:is(button)');
+  const showRoom = r => {
+    roomBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.room === r));
+    document.querySelectorAll('#rooms .ccard').forEach(c => c.hidden = c.dataset.room !== r);
+    document.getElementById('rooms').scrollLeft = 0;
+  };
+  roomBtns.forEach(b => b.addEventListener('click', () => showRoom(b.dataset.room)));
+  showRoom('salon');
+  // Menus déroulants
+  const mms = [...document.querySelectorAll('.mm')];
+  const setOpen = (m, on) => { m.classList.toggle('open', on); m.querySelector('.top').setAttribute('aria-expanded', on); };
+  const closeAll = () => mms.forEach(m => setOpen(m, false));
+  const desktop = matchMedia('(hover: hover) and (min-width: 981px)');
+  mms.forEach(m => {
+    const top = m.querySelector('.top');
+    top.addEventListener('click', e => {
+      if (desktop.matches) { closeAll(); return; }
+      e.preventDefault();
+      const on = !m.classList.contains('open'); closeAll(); setOpen(m, on);
+    });
+    m.addEventListener('mouseenter', () => { if (desktop.matches) top.setAttribute('aria-expanded', true); });
+    m.addEventListener('mouseleave', () => { m.classList.remove('shut'); if (desktop.matches) top.setAttribute('aria-expanded', false); });
+    m.querySelectorAll('.drop a').forEach(a => a.addEventListener('click', () => {
+      const d = a.dataset;
+      if (d.tab) pick(document.getElementById(d.tab));
+      if (d.goroom) showRoom(d.goroom);
+      if (d.goshelf) document.querySelector('[data-shelf="' + d.goshelf + '"]').click();
+      closeAll(); m.classList.add('shut'); a.blur();
+    }));
+  });
+  document.addEventListener('click', e => { if (!e.target.closest('.mm')) closeAll(); });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const m = document.activeElement.closest('.mm'); closeAll();
+    if (m) { m.classList.add('shut'); m.querySelector('.top').focus(); }
+  });
+  document.addEventListener('focusin', e => mms.forEach(m => { if (!m.contains(e.target)) m.classList.remove('shut'); }));  // Gammes produits
+  let shelf = document.getElementById('shelf');
+  document.querySelectorAll('[data-shelf]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-shelf]').forEach(x => {
+      const on = x === b, s = document.getElementById(x.dataset.shelf);
+      x.setAttribute('aria-pressed', on); s.hidden = !on; s.classList.toggle('show', on);
+      if (on) { shelf = s; s.scrollLeft = 0; }
+    });
+  }));
+  document.querySelectorAll('.shelf-nav button').forEach(b => b.addEventListener('click', () => {
+    const step = shelf.querySelector('.pcard').offsetWidth + 16;
+    shelf.scrollBy({ left: step * +b.dataset.dir * (lang === 'ar' ? -1 : 1), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  const film = document.getElementById('film');
+  [...film.children].forEach(f => { const c = f.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelector('img').alt = ''; film.appendChild(c); });
+
+  // Traductions : français (texte d'origine), anglais, arabe avec un peu de darija
+  const L10N = [
+    ["Aller au contenu", "Skip to content", "روح للمحتوى"],
+    ["Sidi Bel Abbès", "Sidi Bel Abbès", "سيدي بلعباس"],
+    ["Couleurs", "Colours", "الألوان"],
+    ["Couleurs Jotun", "Jotun colours", "ألوان جوتن"],
+    ["Couleurs intérieures", "Interior colours", "ألوان الداخل"],
+    ["La palette Jotun 2026, 24 teintes", "The Jotun 2026 palette, 24 shades", "باليتة جوتن 2026، فيها 24 لون"],
+    ["Couleurs extérieures", "Exterior colours", "ألوان الخارج"],
+    ["Teintes pour façades", "Shades for façades", "ألوان للواجهات تاع الديار"],
+    ["Collections de couleurs", "Colour collections", "مجموعات الألوان"],
+    ["Toutes les collections, 2021 à 2026", "Every collection, 2021 to 2026", "كامل المجموعات من 2021 حتى 2026"],
+    ["Produits", "Products", "المنتوجات"],
+    ["Peintures et outils", "Paints and tools", "البنتورة والأدوات"],
+    ["Peinture intérieure", "Interior paint", "بنتورة الداخل"],
+    ["Fenomastic et Lady", "Fenomastic and Lady", "Fenomastic و Lady"],
+    ["Peinture extérieure", "Exterior paint", "بنتورة الخارج"],
+    ["Outils de peinture", "Painting tools", "أدوات الطلاء"],
+    ["Rouleaux, pinceaux, accessoires", "Rollers, brushes, accessories", "رولوات، بينسوات وأكسيسوار"],
+    ["Calculateur de peinture", "Paint calculator", "حساب البنتورة"],
+    ["Combien de litres pour vos murs", "How many litres for your walls", "شحال من لتر يلزمك لحيوطك"],
+    ["Demande de devis", "Request a quote", "اطلب ديفي (السومة)"],
+    ["Envoyée sur WhatsApp en un clic", "Sent on WhatsApp in one tap", "يتبعث في الواتساب بضغطة وحدة"],
+    ["La marque Jotun", "The Jotun brand", "ماركة جوتن"],
+    ["Qualité norvégienne depuis 1926", "Norwegian quality since 1926", "جودة نرويجية من 1926"],
+    ["En rayon chez Muralux", "On the shelves at Muralux", "كاينة عند Muralux"],
+    ["Inspiration", "Inspiration", "أفكار"],
+    ["Idées de couleurs par pièce", "Colour ideas for each room", "أفكار ألوان لكل بيت"],
+    ["Salon", "Living room", "الصالون"],
+    ["Les couleurs du salon", "Living room colours", "ألوان الصالون"],
+    ["Chambre", "Bedroom", "بيت النعاس"],
+    ["Les couleurs de la chambre", "Bedroom colours", "ألوان بيت النعاس"],
+    ["Cuisine", "Kitchen", "الكوزينة"],
+    ["Les couleurs de la cuisine", "Kitchen colours", "ألوان الكوزينة"],
+    ["Façade", "Façade", "الواجهة"],
+    ["Les couleurs de la façade", "Façade colours", "ألوان الواجهة"],
+    ["Galerie photos", "Photo gallery", "معرض التصاور"],
+    ["Toutes nos inspirations", "All our inspiration", "كامل الأفكار تاعنا"],
+    ["Nos services", "Our services", "الخدمات تاعنا"],
+    ["Services", "Services", "الخدمات"],
+    ["Revendeur agréé Jotun · Équipe de professionnels", "Authorised Jotun dealer · Professional team", "موزّع معتمد تاع جوتن · فريق محترف"],
+    ["Mise à la teinte Multicolor", "Multicolor tinting", "تحضير اللون بماشينة Multicolor"],
+    ["Votre couleur préparée sur place", "Your colour mixed on the spot", "اللون تاعك نوجدوهولك في البلاصة"],
+    ["Conseil couleur et produit", "Colour and product advice", "نصيحة في اللون والمنتوج"],
+    ["La bonne peinture pour chaque mur", "The right paint for every wall", "البنتورة الصح لكل حيط"],
+    ["Nuancier et échantillons", "Colour cards and samples", "النيونسيي والعينات"],
+    ["Voir les couleurs en vrai", "See the colours for real", "شوف الألوان بعينيك"],
+    ["Nos magasins", "Our stores", "الحوانيت تاعنا"],
+    ["Cartes, photos et itinéraires", "Maps, photos and directions", "الخرائط، التصاور والطريق"],
+    ["Nos 2 magasins à Sidi Bel Abbès", "Our 2 stores in Sidi Bel Abbès", "عندنا زوج حوانيت في سيدي بلعباس"],
+    ["Magasin 1 · Multicolor Center", "Store 1 · Multicolor Center", "الحانوت 1 · Multicolor Center"],
+    ["698J+2X5, Sidi Bel Abbès", "698J+2X5, Sidi Bel Abbès", "698J+2X5، سيدي بلعباس"],
+    ["Itinéraire ↗", "Directions ↗", "الطريق ↗"],
+    ["Magasin 2 · Route de Tessala", "Store 2 · Tessala road", "الحانوت 2 · طريق تسالة"],
+    ["685W+J75, route de Tessala", "685W+J75, Tessala road", "685W+J75، طريق تسالة"],
+    ["Appeler", "Call", "عيّط"],
+    ["Tendance 2026", "2026 trend", "موضة 2026"],
+    ["Revendeur agréé Jotun · Sidi Bel Abbès", "Authorised Jotun dealer · Sidi Bel Abbès", "موزّع معتمد تاع جوتن · سيدي بلعباس"],
+    ["Donnez à vos murs", "Give your walls", "اعطي لحيوطك"],
+    ["la qualité Jotun.", "Jotun quality.", "الجودة تاع جوتن."],
+    ["Peintures intérieures et extérieures, mise à la teinte, outils et conseil : tout est réuni dans nos deux magasins Muralux.", "Interior and exterior paints, tinting, tools and advice: you will find it all in our two Muralux stores.", "بنتورة الداخل والخارج، تحضير اللون، الأدوات والنصيحة: كلش تلقاه في الزوج حوانيت تاع Muralux."],
+    ["Découvrir nos produits", "Discover our products", "شوف المنتوجات تاعنا"],
+    ["Trouver un magasin", "Find a store", "لقى الحانوت"],
+    ["Magasins", "Stores", "الحوانيت"],
+    ["2 adresses à Sidi Bel Abbès", "2 addresses in Sidi Bel Abbès", "زوج عناوين في سيدي بلعباس"],
+    ["Magasin 1", "Store 1", "الحانوت 1"],
+    ["Magasin 2 · Tessala", "Store 2 · Tessala", "الحانوت 2 · تسالة"],
+    ["Défiler", "Scroll", "هبط"],
+    ["Nos couleurs", "Our colours", "الألوان تاعنا"],
+    ["Toutes les couleurs Jotun,", "Every Jotun colour,", "كامل ألوان جوتن،"],
+    ["préparées sur place", "mixed on the spot", "نوجدوهم في البلاصة"],
+    ["Voir le nuancier en magasin", "See the colour card in store", "شوف النيونسيي في الحانوت"],
+    ["Par pièce", "By room", "حسب البيت"],
+    ["Palette 2026", "2026 palette", "باليتة 2026"],
+    ["Façades", "Façades", "الواجهات"],
+    ["Collections", "Collections", "المجموعات"],
+    ["Rouge profond", "Deep red", "أحمر غامق"],
+    ["Vert profond", "Deep green", "أخضر غامق"],
+    ["Beige caramel", "Caramel beige", "بيج كاراميل"],
+    ["Brun doré", "Golden brown", "قهوي ذهبي"],
+    ["Bleu-gris doux", "Soft blue-grey", "أزرق رمادي خفيف"],
+    ["Vert thé", "Tea green", "أخضر كيما الأتاي"],
+    ["Rose poudré", "Powder pink", "وردي فاتح"],
+    ["Ocre argile", "Clay ochre", "أوكر كيما الطين"],
+    ["Rose doux", "Soft pink", "وردي خفيف"],
+    ["Vert olive", "Olive green", "أخضر زيتوني"],
+    ["Ocre doux", "Soft ochre", "أوكر خفيف"],
+    ["Vert algue", "Seaweed green", "أخضر بحري"],
+    ["Univers 1", "Theme 1", "الجو 1"],
+    ["Univers 2", "Theme 2", "الجو 2"],
+    ["Univers 3", "Theme 3", "الجو 3"],
+    ["Le passage du temps", "The passage of time", "مرور الوقت"],
+    ["Rouges et verts profonds, intemporels.", "Deep reds and greens, timeless.", "أحمر وأخضر غامقين، ما يقدموش."],
+    ["L'art du silence", "The art of silence", "فن الهدوء"],
+    ["Tons clairs et beiges dorés, apaisants.", "Light tones and golden beiges, calming.", "ألوان فاتحة وبيج ذهبي، يريّحو العين."],
+    ["Vie joyeuse", "Joyful living", "حياة فرحانة"],
+    ["Verts feuillus, roses doux, tons terreux.", "Leafy greens, soft pinks, earthy tones.", "أخضر كيما الورق، وردي خفيف، وألوان التراب."],
+    ["Une sélection parmi les 519 couleurs extérieures Jotun, pour les peintures Jotashield.", "A selection from Jotun's 519 exterior colours, for Jotashield paints.", "شوية من 519 لون تاع الخارج عند جوتن، لبنتورة Jotashield."],
+    ["Chaque année, Jotun crée une nouvelle collection. Retrouvez-les toutes sur le nuancier, en magasin.", "Every year Jotun creates a new collection. Find them all on the colour card in store.", "كل عام جوتن تخرّج مجموعة ألوان جديدة. تلقاهم كامل في النيونسيي، في الحانوت."],
+    ["24 couleurs, 3 univers", "24 colours, 3 themes", "24 لون، 3 أجواء"],
+    ["Couleurs et photos : Jotun (jotun.com/dz-fr).", "Colours and photos: Jotun (jotun.com/dz-fr).", "الألوان والتصاور: جوتن (jotun.com/dz-fr)."],
+    ["Les couleurs à l'écran sont indicatives : vérifiez toujours sur le nuancier en magasin.", "On-screen colours are approximate: always check the colour card in store.", "الألوان في الشاشة تقريبية: ديما تأكد منهم في النيونسيي في الحانوت."],
+    ["La marque", "The brand", "الماركة"],
+    ["Jotun protège et embellit depuis 1926.", "Jotun has protected and beautified since 1926.", "جوتن تحمي وتزيّن من 1926."],
+    ["Fabricant norvégien, Jotun est l'un des leaders mondiaux de la peinture : maisons, bâtiments, navires et grands ouvrages.", "Jotun is a Norwegian manufacturer and one of the world's leading paint makers: homes, buildings, ships and major structures.", "جوتن شركة نرويجية، من أكبر شركات البنتورة في العالم: للديار، العمارات، البابورات والمشاريع الكبار."],
+    ["Création, Norvège", "Founded, Norway", "التأسيس، النرويج"],
+    ["Pays", "Countries", "بلد"],
+    ["Usines", "Factories", "مصنع"],
+    ["Métiers", "Business areas", "مجالات"],
+    ["Recherche :", "Research:", "البحث:"],
+    ["un grand centre de R&D en Norvège.", "a large R&D centre in Norway.", "مركز بحث كبير في النرويج."],
+    ["Testée à l'extrême :", "Tested to the extreme:", "مجرّبة في أصعب الظروف:"],
+    ["station d'essai au-delà du cercle polaire.", "a test station beyond the Arctic Circle.", "محطة تجارب فوق الدائرة القطبية."],
+    ["Même qualité partout :", "Same quality everywhere:", "نفس الجودة في كل بلاصة:"],
+    ["une norme HSE dans toutes ses usines.", "one HSE standard in all its factories.", "نفس معيار السلامة HSE في كامل المصانع تاعها."],
+    ["Source : jotun.com", "Source: jotun.com", "المصدر: jotun.com"],
+    ["Nos produits", "Our products", "المنتوجات تاعنا"],
+    ["Tout pour peindre,", "Everything for painting,", "كلش باش تطلي،"],
+    ["dans nos magasins", "in our stores", "في الحوانيت تاعنا"],
+    ["Voir les couleurs 2026", "See the 2026 colours", "شوف ألوان 2026"],
+    ["Intérieur", "Interior", "الداخل"],
+    ["Mat, soyeux ou décoratif, facile à nettoyer.", "Matt, silky or decorative, easy to clean.", "مات، حريري ولا ديكور، ويتغسل ساهل."],
+    ["Effets déco", "Decorative effects", "تأثيرات ديكور"],
+    ["Extérieur", "Exterior", "الخارج"],
+    ["Façades protégées du soleil et de la poussière.", "Façades protected from sun and dust.", "تحمي الواجهة من الشمس والغبرة."],
+    ["Lisse", "Smooth", "ملسا"],
+    ["Texture", "Texture", "تكستير (مخشّنة)"],
+    ["Apprêt", "Primer", "الأساس (سو-كوش)"],
+    ["Outils", "Tools", "الأدوات"],
+    ["Le matériel du peintre", "The painter's kit", "كلش واش يحتاج الدهّان"],
+    ["Rouleaux, pinceaux, spatules et accessoires.", "Rollers, brushes, scrapers and accessories.", "رولوات، بينسوات، سباتيلات وأكسيسوار."],
+    ["La gamme Jotun en magasin", "The Jotun range in store", "منتوجات جوتن اللي عندنا"],
+    ["Intérieur · 8", "Interior · 8", "الداخل · 8"],
+    ["Extérieur · 5", "Exterior · 5", "الخارج · 5"],
+    ["Finition", "Finish", "التشطيب"],
+    ["Mat lisse, aussi lessivable qu'une satinée.", "Smooth matt, as washable as a satin finish.", "مات وملسا، وتتغسل كيما الساتيني."],
+    ["Antibactérienne et antifongique.", "Antibacterial and antifungal.", "ضد الميكروبات وضد العفن (الموازي)."],
+    ["Mat et lisse, bonne lavabilité.", "Matt and smooth, washes well.", "مات وملسا، وتتغسل مليح."],
+    ["Finition soyeuse, couleurs précises.", "Silky finish, true colours.", "لمسة حريرية، والألوان يخرجو كيما هوما."],
+    ["Effet spécial", "Special effect", "تأثير خاص"],
+    ["Finition velours doux.", "Soft velvet finish.", "لمسة كيما القطيفة."],
+    ["Effet romain classique, scintillant.", "Classic Roman effect, shimmering.", "تأثير روماني كلاسيكي، يلمع شوية."],
+    ["Finition nacrée.", "Pearly finish.", "لمسة لامعة كيما اللؤلؤ."],
+    ["Effet daim brossé, mat unique.", "Brushed suede effect, a unique matt.", "تأثير كيما الشامواه، مات وخاص."],
+    ["Couleurs qui ne fanent pas, anti-poussière.", "Colours that don't fade, dust-resistant.", "اللون ما يطيحش مع الشمس، والغبرة ما تشدش فيه."],
+    ["Couleur durable, protection du béton.", "Long-lasting colour, protects concrete.", "لون يدوم، ويحمي البيطون."],
+    ["La texture extérieure la plus durable.", "The most durable exterior texture.", "أقوى تكستير للخارج، يدوم بزاف."],
+    ["Look moderne, protection contre les fissures.", "Modern look, protects against cracks.", "شكل عصري، ويحمي من الشقوق."],
+    ["Résiste aux alcalis, renforce le béton.", "Alkali-resistant, strengthens concrete.", "يقاوم الألكالي ويقوّي البيطون، يتحط قبل البنتورة."],
+    ["Source : jotun.com/dz-fr. Demandez la disponibilité de chaque produit en magasin.", "Source: jotun.com/dz-fr. Ask in store whether each product is available.", "المصدر: jotun.com/dz-fr. سقسي في الحانوت إذا المنتوج كاين."],
+    ["Calcul et devis", "Calculator and quote", "الحساب والديفي"],
+    ["Combien de peinture ?", "How much paint?", "شحال من بنتورة يلزمك؟"],
+    ["Calculez, puis demandez", "Calculate, then ask", "احسب، ومن بعد اطلب"],
+    ["Une pièce", "One room", "بيت واحد"],
+    ["Je connais la surface", "I know the area", "نعرف المساحة"],
+    ["Longueur (m)", "Length (m)", "الطول (م)"],
+    ["Largeur (m)", "Width (m)", "العرض (م)"],
+    ["Hauteur (m)", "Height (m)", "العلو (م)"],
+    ["Portes", "Doors", "الأبواب"],
+    ["Fenêtres", "Windows", "الطاقات"],
+    ["Peindre aussi le plafond", "Paint the ceiling too", "نطلي حتى السقف"],
+    ["Surface à peindre (m²)", "Area to paint (m²)", "المساحة اللي تطليها (م²)"],
+    ["Produit Jotun", "Jotun product", "منتوج جوتن"],
+    ["Nombre de couches", "Number of coats", "شحال من طبقة"],
+    ["Surface", "Area", "المساحة"],
+    ["Peinture estimée", "Estimated paint", "البنتورة اللي تلزمك"],
+    ["Rendements officiels Jotun (jotun.com/dz-fr). Porte comptée 2 m², fenêtre 1,5 m². Résultat indicatif : nous vous confirmons la quantité en magasin.", "Official Jotun coverage rates (jotun.com/dz-fr). A door counts as 2 m², a window as 1.5 m². Approximate result: we confirm the quantity in store.", "الحساب على الأرقام الرسمية تاع جوتن (jotun.com/dz-fr). الباب نحسبوه 2 م² والطاقة 1,5 م². النتيجة تقريبية، ونأكدولك الكمية في الحانوت."],
+    ["Utiliser ce calcul pour mon devis", "Use this result for my quote", "زيد هاد الحساب للديفي تاعي"],
+    ["Demande de devis sur WhatsApp", "Quote request on WhatsApp", "اطلب الديفي في الواتساب"],
+    ["Votre prénom", "Your first name", "الاسم تاعك"],
+    ["Magasin", "Store", "الحانوت"],
+    ["Produit", "Product", "المنتوج"],
+    ["Couleur", "Colour", "اللون"],
+    ["Quantité (litres)", "Quantity (litres)", "الكمية (لتر)"],
+    ["Surface (m²)", "Area (m²)", "المساحة (م²)"],
+    ["Message", "Message", "رسالة"],
+    ["Envoyer ma demande sur WhatsApp", "Send my request on WhatsApp", "ابعث الطلب في الواتساب"],
+    ["Astuce : touchez une couleur sur le site pour l'ajouter ici. Votre demande s'ouvre dans WhatsApp, prête à envoyer au 0560 08 93 95. Rien n'est envoyé sans votre accord.", "Tip: tap any colour on the site to add it here. Your request opens in WhatsApp, ready to send to 0560 08 93 95. Nothing is sent without your OK.", "نصيحة: اضغط على أي لون في الموقع ويتزاد هنا. الطلب يتحل في الواتساب واجد باش تبعثو لـ 0560 08 93 95. حتى حاجة ما تتبعث بلا ما توافق."],
+    ["On vous accompagne,", "We're with you,", "نكونو معاك،"],
+    ["du choix au chantier", "from choice to finished walls", "من الاختيار حتى للخدمة"],
+    ["Votre couleur préparée sur place, au magasin 1.", "Your colour mixed on the spot, at store 1.", "اللون تاعك نوجدوهولك في البلاصة، في الحانوت 1."],
+    ["La bonne peinture pour chaque mur, chaque pièce.", "The right paint for every wall and every room.", "نقولولك أنا بنتورة تصلح لكل حيط ولكل بيت."],
+    ["Voyez les couleurs et les finitions en vrai.", "See colours and finishes for real.", "شوف الألوان والتشطيبات بعينيك قبل ما تشري."],
+    ["Suivi de votre projet", "Project follow-up", "نتبعو معاك المشروع"],
+    ["Une équipe joignable par téléphone et WhatsApp.", "A team you can reach by phone and WhatsApp.", "فريق تلقاه في التيليفون والواتساب."],
+    ["Inspirations", "Inspiration", "أفكار"],
+    ["Des idées de couleurs pour chaque pièce.", "Colour ideas for every room.", "أفكار ألوان لكل بيت في الدار."],
+    ["Salons, chambres et façades : passez la souris sur une photo pour l'arrêter.", "Living rooms, bedrooms and façades: hover over a photo to pause it.", "صالونات، بيوت النعاس وواجهات: حط الماوس على تصويرة باش تحبس."],
+    ["Salon bleu nuit", "Midnight-blue living room", "صالون أزرق ليلي"],
+    ["Façade Jotashield Tex", "Jotashield Tex façade", "واجهة بـ Jotashield Tex"],
+    ["Salon gris", "Grey living room", "صالون رمادي"],
+    ["Moulures et blanc", "Mouldings and white", "زخرفة وأبيض"],
+    ["Cuisine 2026", "2026 kitchen", "كوزينة 2026"],
+    ["Chambre douce", "Soft bedroom", "بيت نعاس هادي"],
+    ["Maison", "House", "دار"],
+    ["Salon vert sauge", "Sage-green living room", "صالون أخضر فاتح"],
+    ["Venez nous voir. Touchez la carte pour l'itinéraire.", "Come and see us. Tap the map for directions.", "أرواح عندنا. اضغط على الخريطة يخرجلك الطريق."],
+    ["L'équipe Muralux · Route de Tessala", "The Muralux team · Tessala road", "فريق Muralux · طريق تسالة"],
+    ["Adresse", "Address", "العنوان"],
+    ["Téléphone et WhatsApp", "Phone and WhatsApp", "التيليفون والواتساب"],
+    ["WhatsApp", "WhatsApp", "واتساب"],
+    ["Téléphone", "Phone", "التيليفون"],
+    ["Muralux, revendeur agréé Jotun à Sidi Bel Abbès. Deux magasins pour vous servir.", "Muralux, authorised Jotun dealer in Sidi Bel Abbès. Two stores to serve you.", "Muralux، موزّع معتمد تاع جوتن في سيدي بلعباس. زوج حوانيت في خدمتكم."],
+    ["Le site", "The site", "الموقع"],
+    ["Contact", "Contact", "اتصل بنا"],
+    ["Magasin 1 :", "Store 1:", "الحانوت 1:"],
+    ["Magasin 2 :", "Store 2:", "الحانوت 2:"],
+    ["Muralux, revendeur agréé Jotun · Jotun et le logo Jotun sont des marques de Jotun A/S. Photos : © Jotun et Muralux.", "Muralux, authorised Jotun dealer · Jotun and the Jotun logo are trademarks of Jotun A/S. Photos: © Jotun and Muralux.", "Muralux، موزّع معتمد تاع جوتن · Jotun واللوغو تاع Jotun علامات تجارية تاع Jotun A/S. التصاور: © Jotun و Muralux."],
+    ["Itinéraire", "Directions", "الطريق"],
+    ["Jotun Muralux Sidi Bel Abbès, haut de page", "Jotun Muralux Sidi Bel Abbès, top of page", "Jotun Muralux سيدي بلعباس، أول الصفحة"],
+    ["Sections", "Sections", "الأقسام"],
+    ["Réseaux sociaux", "Social media", "مواقع التواصل"],
+    ["Appeler Muralux", "Call Muralux", "عيّط لـ Muralux"],
+    ["Accueil", "Home", "الرئيسية"],
+    ["Couleur tendance Jotun 2026 : Pink Ambience 20362", "Jotun 2026 trend colour: Pink Ambience 20362", "لون الموضة تاع جوتن 2026: Pink Ambience 20362"],
+    ["Descendre vers la suite", "Scroll down", "هبط للباقي"],
+    ["Choisir une pièce", "Choose a room", "اختار البيت"],
+    ["Les 24 couleurs de la palette Jotun 2026", "The 24 colours of the Jotun 2026 palette", "24 لون تاع باليتة جوتن 2026"],
+    ["Couleurs extérieures Jotun", "Jotun exterior colours", "ألوان الخارج تاع جوتن"],
+    ["Intérieur peint avec un pot Fenomastic Wonderwall Lux de Jotun", "Interior painted with Jotun Fenomastic Wonderwall Lux", "داخل مطلي بـ Fenomastic Wonderwall Lux تاع جوتن"],
+    ["Salon aux murs vert sauge", "Living room with sage-green walls", "صالون حيوطو خضر فاتح"],
+    ["Villa peinte avec Jotashield", "Villa painted with Jotashield", "فيلا مطلية بـ Jotashield"],
+    ["Rayon outils de peinture et présentoir Jotun Wonderwall Lux en magasin", "Painting tools shelf and Jotun Wonderwall Lux display in store", "رف أدوات الطلاء وإعلان Wonderwall Lux في الحانوت"],
+    ["Choisir une gamme", "Choose a range", "اختار النوع"],
+    ["Produits précédents", "Previous products", "المنتوجات اللي قبل"],
+    ["Produits suivants", "Next products", "المنتوجات اللي بعد"],
+    ["Gamme intérieure Jotun", "Jotun interior range", "منتوجات الداخل تاع جوتن"],
+    ["Gamme extérieure Jotun", "Jotun exterior range", "منتوجات الخارج تاع جوتن"],
+    ["Mode de calcul", "Calculation mode", "طريقة الحساب"],
+    ["Facultatif", "Optional", "ماشي ضروري"],
+    ["Ex. 20362 Pink Ambience", "e.g. 20362 Pink Ambience", "مثلا 20362 Pink Ambience"],
+    ["Pièce, état des murs, date souhaitée...", "Room, wall condition, preferred date...", "أنا بيت، كيفاش راهم الحيوط، وقتاش تحب..."],
+    ["Mur de nuancier Jotun en magasin", "Jotun colour card wall in store", "حيط النيونسيي تاع جوتن في الحانوت"],
+    ["Showroom Jotun Muralux", "Jotun Muralux showroom", "الشوروم تاع Jotun Muralux"],
+    ["Pots de peinture Jotun en stock", "Jotun paint tins in stock", "سطولة بنتورة جوتن موجودين"],
+    ["L'équipe Muralux devant le magasin Jotun de la route de Tessala", "The Muralux team in front of the Jotun store on Tessala road", "فريق Muralux قدّام حانوت جوتن تاع طريق تسالة"],
+    ["Contact rapide", "Quick contact", "اتصال سريع"],
+    ["Appeler le magasin 1", "Call store 1", "عيّط للحانوت 1"],
+    ["Nous écrire sur WhatsApp", "Message us on WhatsApp", "ابعثلنا في الواتساب"],
+    ["1 couche", "1 coat", "طبقة وحدة"],
+    ["2 couches", "2 coats", "زوج طبقات"],
+    ["3 couches", "3 coats", "3 طبقات"],
+    ["Je ne sais pas encore, conseillez-moi", "I'm not sure yet, please advise me", "مازال ما عرفتش، نصحوني"],
+    ["Autre", "Other", "حاجة أخرى"],
+    ["Langue", "Language", "اللغة"],
+    ["Calcul ajouté à votre devis", "Result added to your quote", "الحساب تزاد للديفي تاعك"],
+    ["Voir le devis", "See the quote", "شوف الديفي"],
+    ["Bonjour Muralux, je souhaite un renseignement sur les peintures Jotun.", "Hello Muralux, I would like some information about Jotun paints.", "السلام عليكم Muralux، نحب نسقسي على بنتورة جوتن."],
+    ["Jotun Muralux Sidi Bel Abbès | Revendeur agréé Jotun", "Jotun Muralux Sidi Bel Abbès | Authorised Jotun dealer", "Jotun Muralux سيدي بلعباس | موزّع معتمد تاع جوتن"]
+  ];
+  const DICT = { en: {}, ar: {} };
+  L10N.forEach(r => { DICT.en[r[0]] = r[1]; DICT.ar[r[0]] = r[2]; });
+  const ROOMS = { Salon: ['Living room', 'صالون'], Chambre: ['Bedroom', 'بيت نعاس'], Cuisine: ['Kitchen', 'كوزينة'] };
+  const PATTERNS = [
+    [/^Choisir la couleur (.+) pour mon devis/, m => ['Choose colour ' + m[1] + ' for my quote', 'اختار اللون ' + m[1] + ' للديفي']],
+    [/^(Salon|Chambre|Cuisine) peint en Jotun (.+)/, m => [ROOMS[m[1]][0] + ' painted in Jotun ' + m[2], ROOMS[m[1]][1] + ' مطلي بـ Jotun ' + m[2]]],
+    [/^Façade peinte en Jotun (.+)/, m => ['Façade painted in Jotun ' + m[1], 'واجهة مطلية بـ Jotun ' + m[1]]],
+    [/^Univers (.+), palette Jotun 2026/, (m, lg) => ['Theme "' + tr(m[1], lg) + '", Jotun 2026 palette', 'جو «' + tr(m[1], lg) + '»، باليتة جوتن 2026']],
+    [/^Collection de couleurs Jotun (.+) (\d{4})/, m => ['Jotun colour collection ' + m[1] + ' ' + m[2], 'مجموعة ألوان جوتن ' + m[1] + ' ' + m[2]]],
+    [/^Collection (\d{4})/, m => [m[1] + ' collection', 'مجموعة ' + m[1]]],
+    [/^Pot (.+)/, m => [m[1] + ' tin', 'سطل ' + m[1]]],
+    [/^Itinéraire vers Muralux (\d) dans Google Maps/, m => ['Directions to Muralux ' + m[1] + ' in Google Maps', 'الطريق لـ Muralux ' + m[1] + ' في Google Maps']],
+    [/^Plan d'accès au magasin Muralux (\d)/, m => ['Map to Muralux store ' + m[1], 'خريطة الحانوت Muralux ' + m[1]]],
+    [/^Carte Muralux (\d)/, m => ['Muralux ' + m[1] + ' map', 'خريطة Muralux ' + m[1]]],
+    [/^(.+) · ([\d,]+) m²\/L/, m => [m[1] + ' · ' + m[2].replace(',', '.') + ' m²/L', m[0]]]
+  ];
+  const UNITS = { fr: ['m²', 'L', 'fr-FR'], en: ['m²', 'L', 'en-GB'], ar: ['م²', 'لتر', 'fr-FR'] };
+  let lang = 'fr';
+  function tr(s, lg) {
+    lg = lg || lang;
+    if (lg === 'fr' || !DICT[lg]) return s;
+    if (DICT[lg][s] != null) return DICT[lg][s];
+    for (const p of PATTERNS) {
+      const m = s.match(p[0]);
+      if (m && m[0].length === s.length) return p[1](m, lg)[lg === 'en' ? 0 : 1];
+    }
+    return s;
+  }
+
+  // Calculateur de peinture
+  const byId = id => document.getElementById(id);
+  const num = id => Math.max(0, parseFloat(String(byId(id).value).replace(',', '.')) || 0);
+  const fmt = x => x.toLocaleString(UNITS[lang][2], { maximumFractionDigits: 1 });
+  let calcArea = 0, calcL = 0;
+  const calc = () => {
+    const mode = document.querySelector('#calc [name="mode"]:checked').value;
+    document.querySelectorAll('#calc [data-for]').forEach(f => f.hidden = f.dataset.for !== mode);
+    let a;
+    if (mode === 'piece') {
+      const l = num('c-l'), w = num('c-w'), h = num('c-h');
+      a = 2 * (l + w) * h - num('c-d') * 2 - num('c-f') * 1.5 + (byId('c-ceil').checked ? l * w : 0);
+    } else a = num('c-s');
+    a = Math.max(0, a);
+    const rate = +byId('c-p').selectedOptions[0].dataset.rate, n = +byId('c-n').value;
+    calcArea = a; calcL = Math.ceil(a * n / rate * 2) / 2;
+    byId('r-s').textContent = fmt(a) + ' ' + UNITS[lang][0];
+    byId('r-l').textContent = '≈ ' + fmt(calcL) + ' ' + UNITS[lang][1];
+  };
+  byId('calc').addEventListener('input', calc);
+  byId('calc').addEventListener('change', calc);
+  byId('calc').addEventListener('submit', e => e.preventDefault());
+  calc();
+  // Petit message de confirmation
+  let toastTimer;
+  const toast = (msg, link) => {
+    const el = byId('toast'); el.textContent = msg;
+    if (link) { const a = document.createElement('a'); a.href = '#quote'; a.textContent = tr('Voir le devis'); el.append(a); }
+    el.classList.add('show'); clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+  };
+  byId('to-devis').addEventListener('click', () => {
+    byId('q-p').value = byId('c-p').value; byId('q-l').value = calcL; byId('q-s').value = Math.round(calcArea);
+    byId('quote').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    toast(tr('Calcul ajouté à votre devis'));
+  });
+  // Couleurs : un clic ajoute la couleur au devis
+  const hexOf = {};
+  const colourItems = [...document.querySelectorAll('.chip, .ccard')].map(el => {
+    const code = el.querySelector('small').textContent.replace('Jotun', '').trim();
+    const name = el.querySelector('b').textContent.trim();
+    const label = (code ? code + ' ' : '') + name;
+    hexOf[label] = getComputedStyle(el).getPropertyValue('--c').trim();
+    el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', 'Choisir la couleur ' + label + ' pour mon devis');
+    const choose = () => { byId('q-c').value = label; byId('quote').style.setProperty('--qc', hexOf[label]); toast({ fr: 'Couleur ' + name + ' ajoutée', en: 'Colour ' + name + ' added', ar: 'اللون ' + name + ' تزاد للديفي' }[lang], true); };
+    el.addEventListener('click', choose);
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(); } });
+    return label;
+  });
+  [...new Set(colourItems)].forEach(l => { const o = document.createElement('option'); o.value = l; byId('q-colors').append(o); });
+  byId('q-c').addEventListener('input', () => byId('quote').style.setProperty('--qc', hexOf[byId('q-c').value.trim()] || '#fff'));
+  // Envoi du devis sur WhatsApp
+  byId('quote').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => byId(id).value.trim();
+    const opt = id => byId(id).selectedOptions[0].textContent.trim();
+    const W = {
+      fr: ['Bonjour Muralux', ', je suis ', '. Je souhaite un devis :', 'Produit', 'Couleur', 'Quantité', 'Surface', 'Magasin', 'Message', ' : '],
+      en: ['Hello Muralux', ', my name is ', '. I would like a quote:', 'Product', 'Colour', 'Quantity', 'Area', 'Store', 'Message', ': '],
+      ar: ['السلام عليكم Muralux', '، أنا ', '. نحب ديفي:', 'المنتوج', 'اللون', 'الكمية', 'المساحة', 'الحانوت', 'رسالة', ': ']
+    }[lang];
+    const line = (i, val) => '• ' + W[i] + W[9] + val;
+    const lines = [W[0] + (v('q-name') ? W[1] + v('q-name') : '') + W[2]];
+    lines.push(line(3, opt('q-p')));
+    if (v('q-c')) lines.push(line(4, v('q-c')));
+    if (v('q-l')) lines.push(line(5, v('q-l') + ' ' + UNITS[lang][1]));
+    if (v('q-s')) lines.push(line(6, v('q-s') + ' ' + UNITS[lang][0]));
+    lines.push(line(7, opt('q-shop')));
+    if (v('q-m')) lines.push(line(8, v('q-m')));
+    window.open('https://wa.me/213560089395?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+  // Apparition au défilement, une seule fois
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // Menu : la section visible est soulignée
+  const links = [...document.querySelectorAll('.menu .top')];
+  const spy = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+
+  // Rail de contact : apparaît après l'accueil
+  const rail = document.getElementById('rail');
+  const heroWatch = new IntersectionObserver(([e]) => {
+    rail.classList.toggle('show', !e.isIntersecting);
+    if (e.intersectionRatio > 0.5) links.forEach(a => a.classList.remove('on'));
+  }, { threshold: [0.1, 0.5] });
+  heroWatch.observe(document.querySelector('.hero'));
+
+  // Changer de langue : on garde le texte français d'origine et on le remplace
+  const norm = s => s.replace(/\s+/g, ' ').trim();
+  const texts = [], attrs = [];
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: n => (!norm(n.nodeValue) || n.parentElement.closest('script,style,svg,datalist,.lang')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+  });
+  for (let n = walker.nextNode(); n; n = walker.nextNode()) texts.push([n, n.nodeValue]);
+  document.querySelectorAll('[placeholder],[aria-label],[alt],[title],optgroup[label]').forEach(el => {
+    if (el.closest('.lang button')) return;
+    ['placeholder', 'aria-label', 'alt', 'title'].forEach(a => { if (el.hasAttribute(a)) attrs.push([el, a, el.getAttribute(a)]); });
+    if (el.tagName === 'OPTGROUP') attrs.push([el, 'label', el.label]);
+  });
+  const waLinks = [...document.querySelectorAll('a[href*="wa.me/"]')].map(a => [a, a.getAttribute('href')]);
+  const baseTitle = document.title;
+  document.querySelectorAll('svg path').forEach(p => {
+    if (/^M(5 12h14|15 18l-6-6|9 6l6 6)/.test(p.getAttribute('d') || '')) p.closest('svg').classList.add('dir-ico');
+  });
+  const setLang = (lg, save) => {
+    lang = (lg === 'en' || lg === 'ar') ? lg : 'fr';
+    const root = document.documentElement;
+    root.lang = lang;
+    if (lang === 'ar') root.dir = 'rtl'; else root.removeAttribute('dir');
+    texts.forEach(([n, fr]) => {
+      const k = norm(fr), t = tr(k);
+      n.nodeValue = t === k ? fr : fr.slice(0, fr.length - fr.trimStart().length) + t + fr.slice(fr.trimEnd().length);
+    });
+    attrs.forEach(([el, a, fr]) => { const v = tr(norm(fr)); if (el.getAttribute(a) !== v) el.setAttribute(a, v); });
+    document.title = tr(baseTitle);
+    waLinks.forEach(([a, href]) => {
+      const i = href.indexOf('?text=');
+      if (i > -1) a.setAttribute('href', href.slice(0, i) + '?text=' + encodeURIComponent(tr(decodeURIComponent(href.slice(i + 6)))));
+    });
+    document.querySelectorAll('.store-map iframe').forEach(f => {
+      const s = f.getAttribute('src') || '', ns = s.replace(/hl=\w+/, 'hl=' + lang);
+      if (ns !== s) f.setAttribute('src', ns);
+    });
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    calc();
+    byId('toast').classList.remove('show');
+    if (save) { try { localStorage.setItem('muralux-lang', lang); } catch (e) { /* stockage indisponible */ } }
+  };
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  let startLang = 'fr';
+  try { startLang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('muralux-lang') || 'fr'; } catch (e) { /* stockage indisponible */ }
+  if (startLang !== 'fr') setLang(startLang);
+}
+</script>
+</body>
+</html>
